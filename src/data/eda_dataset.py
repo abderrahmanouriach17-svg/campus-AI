@@ -5,7 +5,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 
-DATASET_PATH = ROOT / "data" / "raw" / "dataset_raw_v0.csv"
+DATASET_PATH = ROOT / "data" / "raw" / "dataset_raw_v5.csv"
 REPORT_PATH = ROOT / "reports" / "eda_report.txt"
 
 # Charger le dataset

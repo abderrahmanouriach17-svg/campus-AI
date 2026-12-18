@@ -245,7 +245,7 @@ Le cours de réseaux aura lieu dans quel local ?,timetable_room,timetable,synthe
 Y a-t-il des frais supplémentaires à prévoir ?,registration_fees,registration,synthetic
 Jusqu'à quand peut-on déposer le dossier ?,registration_deadline,registration,synthetic
 À quel service faut-il s'adresser pour s'inscrire ?,registration_procedure,registration,synthetic
-Quelles sont les périodes de congé cette année ?,timetable_calendar,timetable,synthetic
+Quel est le calendrier des vacances universitaires ?,timetable_calendar,timetable,synthetic
 Quel est le délai entre les résultats et le rattrapage ?,exam_retake,exams,synthetic
 Comment obtenir les documents de cette matière ?,course_resources,courses,synthetic
 Les examens sont prévus pour quelle semaine ?,exam_date,exams,synthetic
@@ -296,7 +296,7 @@ Bonjour le chatbot.,greeting,general,synthetic
 "C'est gentil, merci.",thanks,general,synthetic
 Où consulter les consignes de réinscription ?,registration_reenrollment,registration,synthetic
 Quelles précautions faut-il prendre avant le contrôle ?,exam_instructions,exams,synthetic
-Où déposer mon dossier d'inscription ?,registration_procedure,registration,synthetic
+À quel service administratif dois-je transmettre mon dossier ?,registration_procedure,registration,synthetic
 À quel endroit doit-on passer l'épreuve ?,exam_location,exams,synthetic
 Je cherche la salle prévue pour notre épreuve.,exam_location,exams,synthetic
 Quels critères seront utilisés pour évaluer les étudiants ?,course_evaluation,courses,synthetic
@@ -541,7 +541,7 @@ Je vous remercie pour votre aide.,thanks,general,synthetic
 Est-ce qu'un enseignant a échangé son créneau avec un autre ?,timetable_changes,timetable,synthetic
 Quel amphithéâtre est indiqué pour le cours magistral ?,timetable_room,timetable,synthetic
 Comment obtenir la confirmation de mon inscription ?,registration_procedure,registration,synthetic
-Quels sont les frais de réinscription ?,registration_fees,registration,synthetic
+Quel est le montant des frais administratifs universitaires ?,registration_fees,registration,synthetic
 Je voudrais consulter mon planning de jeudi.,timetable_day,timetable,synthetic
 Où trouver les supports de cours de cette matière ?,course_resources,courses,synthetic
 Existe-t-il des exercices pour accompagner ce cours ?,course_resources,courses,synthetic

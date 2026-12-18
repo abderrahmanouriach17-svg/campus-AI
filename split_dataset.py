@@ -44,7 +44,7 @@ train_df.to_csv(
 )
 
 validation_df.to_csv(
-    OUTPUT_DIR / "validation.csv",
+    OUTPUT_DIR / "val.csv",
     index=False,
     encoding="utf-8-sig"
 )

@@ -7,7 +7,7 @@ from collections import Counter
 # Racine du projet
 ROOT = Path(__file__).resolve().parents[2]
 
-DATASET_PATH = ROOT / "data" / "raw" / "dataset_raw_v4.csv"
+DATASET_PATH = ROOT / "data" / "raw" / "dataset_raw_v5.csv"
 INTENTS_PATH = ROOT / "configs" / "intents.json"
 
 REQUIRED_COLUMNS = ["text", "intent", "category", "source"]
