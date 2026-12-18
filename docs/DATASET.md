@@ -2,29 +2,33 @@
 
 ## 1. Présentation
 
-Le dataset est destiné à entraîner et évaluer un chatbot intelligent d’assistance aux étudiants.
+Le dataset est destiné à entraîner et à évaluer un chatbot intelligent d’assistance aux étudiants.
 
-Il contient des questions formulées en langage naturel et associées à des intentions et des catégories.
+Il contient des questions formulées en langage naturel et associées à des intentions et des catégories afin de permettre au modèle de comprendre les demandes des étudiants.
+
+Le dataset final contient **790 questions**, réparties sur **28 intentions** et **6 catégories**.
 
 ## 2. Structure des données
 
 Le dataset contient quatre colonnes :
 
-- `text` : question de l'étudiant.
+- `text` : question formulée par l'étudiant.
 - `intent` : intention associée à la question.
-- `category` : domaine fonctionnel.
+- `category` : domaine fonctionnel de la question.
 - `source` : origine de la question.
 
 ## 3. Organisation des intentions
 
 Le dataset contient 28 intentions réparties sur 6 catégories :
 
-- Courses : 6 intentions.
-- Exams : 6 intentions.
-- Timetable : 5 intentions.
-- Registration : 6 intentions.
-- General : 4 intentions.
-- OOS : 1 intention.
+- **Courses** : 6 intentions.
+- **Exams** : 6 intentions.
+- **Timetable** : 5 intentions.
+- **Registration** : 6 intentions.
+- **General** : 4 intentions.
+- **OOS** : 1 intention.
+
+La répartition des exemples est équilibrée : 30 questions pour la majorité des intentions et 20 questions pour les intentions générales et OOS.
 
 ## 4. Sources des données
 
@@ -39,40 +43,60 @@ Aucune information universitaire réelle n'est inventée ou présentée comme un
 Les opérations réalisées comprennent :
 
 - Vérification des valeurs manquantes.
-- Détection des doublons.
-- Vérification de la cohérence des intentions et catégories.
+- Détection des doublons exacts.
+- Détection des quasi-doublons à l'aide de la similarité textuelle.
+- Vérification de la cohérence des intentions et des catégories.
 - Contrôle des exemples ambigus.
-- Vérification des chevauchements entre les ensembles.
+- Vérification des chevauchements entre les ensembles Train, Validation et Test.
 
-Résultats de validation :
+### Résultats de validation
+
 - Valeurs manquantes : 0.
-- Doublons détectés : 0.
+- Erreurs détectées : 0.
+- Avertissements : 0.
+- Doublons exacts entre les ensembles : 0.
+- Quasi-doublons détectés entre les ensembles : 0.
 - Chevauchements entre les ensembles : 0.
+
+La validation du dataset s'est terminée sans erreur ni avertissement.
 
 ## 6. Répartition des données
 
-Le dataset final contient 790 questions.
+Le dataset final contient 790 questions réparties en trois ensembles :
 
-| Ensemble | Nombre |
-|---|---:|
-| Train | 553 |
-| Validation | 118 |
-| Test | 119 |
-| Total | 790 |
+| Ensemble | Nombre de questions | Pourcentage |
+|---|---:|---:|
+| Train | 553 | 70 % |
+| Validation | 118 | 15 % |
+| Test | 119 | 15 % |
+| **Total** | **790** | **100 %** |
 
-Les trois ensembles sont séparés afin de limiter les fuites de données pendant l'entraînement et l'évaluation.
+Les trois ensembles sont séparés afin de limiter les fuites de données (*Data Leakage*) pendant l'entraînement et l'évaluation du modèle.
 
 ## 7. Analyse exploratoire (EDA)
 
-L'analyse exploratoire a permis d'étudier :
+L'analyse exploratoire des données a permis d'étudier :
+
 - La distribution des intentions.
 - La répartition des catégories.
-- Les effectifs des différents exemples.
-- Les caractéristiques générales du dataset.
+- Le nombre d'exemples par intention.
+- Les caractéristiques générales des questions.
+- La longueur des textes.
 
-Les résultats sont disponibles dans le dossier `reports/` et le notebook `notebooks/eda_dataset.ipynb`.
+### Statistiques générales
+
+- Nombre de questions : 790.
+- Nombre d'intentions : 28.
+- Nombre de catégories : 6.
+- Longueur minimale : 6 caractères.
+- Longueur maximale : 77 caractères.
+- Longueur moyenne : 49,74 caractères.
+
+Les résultats de l'analyse sont disponibles dans le dossier `reports/` ainsi que dans le notebook `notebooks/eda_dataset.ipynb`.
 
 ## 8. Fichiers livrés
+
+Les fichiers liés à la préparation et à la validation du dataset sont organisés comme suit :
 
 - `configs/intents.json`
 - `data/raw/dataset_raw_v5.csv`
@@ -81,6 +105,7 @@ Les résultats sont disponibles dans le dossier `reports/` et le notebook `noteb
 - `data/processed/test.csv`
 - `src/data/validate_dataset.py`
 - `src/data/eda_dataset.py`
+- `src/data/check_similarity.py`
 - `split_dataset.py`
 - `verify_split.py`
 - `reports/eda_report.txt`
@@ -90,4 +115,10 @@ Les résultats sont disponibles dans le dossier `reports/` et le notebook `noteb
 
 ## 9. Conclusion
 
-Le dataset final est préparé, nettoyé, validé et séparé en trois ensembles. Il est destiné à être utilisé dans le pipeline NLP et pour l'entraînement du modèle de classification BiLSTM.
+Le dataset final est préparé, nettoyé, analysé et validé.
+
+Il contient 790 questions réparties sur 28 intentions et 6 catégories. La séparation en ensembles Train, Validation et Test a été effectuée avec succès.
+
+Les vérifications réalisées n'ont détecté aucune erreur, aucun avertissement et aucun quasi-doublon entre les trois ensembles.
+
+Le dataset est ainsi prêt à être utilisé dans le pipeline NLP pour la préparation des données et l'entraînement du modèle de classification BiLSTM.

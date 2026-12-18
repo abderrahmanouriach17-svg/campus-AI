@@ -162,7 +162,7 @@ Y a-t-il une mise à jour du programme des cours ?,timetable_changes,timetable,s
 Quelles sont les dates des vacances universitaires ?,timetable_calendar,timetable,synthetic
 Je cherche le calendrier académique.,timetable_calendar,timetable,synthetic
 Quand commence le prochain semestre ?,timetable_calendar,timetable,synthetic
-Quelles sont les périodes de congé cette année ?,timetable_calendar,timetable,synthetic
+Quel est le calendrier des vacances universitaires ?,timetable_calendar,timetable,synthetic
 Pouvez-vous me donner le calendrier universitaire ?,timetable_calendar,timetable,synthetic
 À quelle date se termine le semestre ?,timetable_calendar,timetable,synthetic
 Quand débute l'année universitaire ?,timetable_calendar,timetable,synthetic
@@ -666,7 +666,7 @@ Y a-t-il des frais de dossier ?,registration_fees,registration,synthetic
 Comment payer les frais d'inscription ?,registration_fees,registration,synthetic
 Le paiement se fait-il en ligne ou à l'établissement ?,registration_fees,registration,synthetic
 Un reçu est-il délivré après le paiement ?,registration_fees,registration,synthetic
-Quels sont les frais de réinscription ?,registration_fees,registration,synthetic
+Quel est le montant des frais administratifs universitaires ?,registration_fees,registration,synthetic
 Dois-je payer des frais supplémentaires ?,registration_fees,registration,synthetic
 Les frais sont-ils identiques pour toutes les filières ?,registration_fees,registration,synthetic
 Peut-on payer les frais en plusieurs fois ?,registration_fees,registration,synthetic
@@ -683,7 +683,7 @@ Quelles sont les étapes pour une première inscription ?,registration_procedure
 Comment procéder pour s'inscrire administrativement ?,registration_procedure,registration,synthetic
 L'inscription se fait-elle d'abord en ligne ?,registration_procedure,registration,synthetic
 Quelle est l'étape après la préinscription ?,registration_procedure,registration,synthetic
-Où déposer mon dossier d'inscription ?,registration_procedure,registration,synthetic
+À quel service administratif dois-je transmettre mon dossier ?,registration_procedure,registration,synthetic
 Faut-il prendre un rendez-vous avant le dépôt ?,registration_procedure,registration,synthetic
 Comment valider définitivement mon inscription ?,registration_procedure,registration,synthetic
 Dois-je créer un compte sur la plateforme ?,registration_procedure,registration,synthetic
