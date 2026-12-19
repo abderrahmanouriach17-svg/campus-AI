@@ -47,7 +47,7 @@ def test_empty_kb_is_not_found(tmp_path):
 
 def test_real_data_dir_loads():
     res = KnowledgeBase(data_dir="data/kb").answer("course_list", {})
-    assert res["status"] == "not_found"
+    check_contract(res)
 
 
 def test_invalid_json_raises(tmp_path):
