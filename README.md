@@ -1,64 +1,108 @@
-\# Chatbot intelligent d'assistance aux étudiants
+# Chatbot intelligent d'assistance aux étudiants
 
+Mini-projet *Intelligence Artificielle Avancée* (IDD S3, EST Tétouan, Dr. Chaimae Ouazri).
 
+Le chatbot répond aux questions des étudiants sur quatre domaines : **cours**, **examens**, **emploi du temps** et **inscriptions**. Il ne répond qu'à partir des informations présentes dans sa base de connaissances et dit clairement quand une information est absente.
 
-Mini-projet \*Intelligence Artificielle Avancée\* (IDD S3, EST Tétouan, Dr. Chaimae Ouazri).
+* Application en ligne : **https://chatbot-etudiant-ia-9a9pxiuvkatc77cy5r2uum.streamlit.app/**
+* Dépôt GitHub : https://github.com/abderrahmanouriach17-svg/chatbot-etudiant-ia
 
+## Pipeline
 
+```
+Question -> prétraitement NLP -> classification BiLSTM -> extraction d'entités
+         -> Knowledge Base -> réponse (interface Streamlit)
+```
 
-Chatbot qui répond aux questions des étudiants sur les \*\*cours\*\*, les \*\*examens\*\*,
+|Étape|Rôle|Fichier|
+|-|-|-|
+|Prétraitement|minuscules, sans accents ni ponctuation, tokenisation|`src/nlp/preprocess.py`|
+|Vocabulaire|PAD=0, UNK=1, construit sur le train uniquement|`src/nlp/vocab.py`|
+|Données PyTorch|`IntentDataset`, DataLoaders avec padding|`src/nlp/dataset.py`|
+|Modèle|Embedding, BiLSTM, pooling max + moyenne, Linear|`src/model/bilstm.py`|
+|Prédiction|intention, catégorie, confiance, top-k|`src/model/predict.py`|
+|Entités|cours, jour, date, groupe, type d'examen|`src/kb/entities.py`|
+|Base de connaissances|réponse structurée (statut, texte, source)|`src/kb/knowledge\_base.py`|
+|Moteur|orchestration, sessions, cas d'erreur|`src/chatbot/engine.py`|
+|Interface|application Streamlit|`app/streamlit\_app.py`|
 
-l'\*\*emploi du temps\*\* et les \*\*inscriptions\*\*.
+## Équipe
 
+|Membre|Rôle|
+|-|-|
+|Abderrahmane Ouriach|Chef de projet, backend, intégration, déploiement|
+|Ilyas Lamkadmi|Dataset|
+|Mohamed Abrrane|NLP|
+|Soufiane Boufkran|Deep Learning (BiLSTM)|
+|Salah Eddin Hader|Knowledge Base, entités, interface|
 
+## Installation (Windows)
 
-\## Pipeline
+```
+git clone https://github.com/abderrahmanouriach17-svg/chatbot-etudiant-ia.git
+cd chatbot-etudiant-ia
+python -m venv .venv
+.venv\\Scripts\\activate.bat
+pip install -r requirements.txt
+```
 
-Question → prétraitement NLP → classification BiLSTM → extraction d'entités
+## Lancement
 
-→ Knowledge Base → réponse Streamlit.
+```
+set CHATBOT\_MODE=real
+streamlit run app/streamlit\_app.py
+```
 
+`CHATBOT\_MODE=fake` lance une version de démonstration avec des composants simulés (sans modèle).
 
+## Tests
 
-\## Équipe
+```
+python -m pytest -q tests
+```
 
-| Membre | Rôle |
+## Entraîner et évaluer le modèle
 
-|---|---|
+```
+python -m src.nlp.dataset              # crée models/vocab.json et models/labels.json
+python -m src.model.baseline\_tfidf     # référence TF-IDF + régression logistique
+python -m src.model.train              # entraîne le BiLSTM (validation uniquement)
+python -m src.model.evaluate --split val
+python -m src.model.evaluate --split test   # évaluation finale, une seule fois
+```
 
-| Abderrahmane Ouriach | Chef de projet, backend, intégration, déploiement |
+Le notebook Google Colab `notebooks/train\_bilstm\_colab.ipynb` reproduit ces étapes.
 
-| Ilyas Lamkadmi | Dataset |
+## Données
 
-| Mohamed Abrrane | NLP |
+* `data/raw/` : dataset brut. `data/processed/` : `train.csv`, `val.csv`, `test.csv` (colonnes `text`, `intent`, `category`, `source`).
+* 28 intentions (liste dans `configs/intents.json`), questions en français, **synthétiques** (colonne `source`).
+* Séparation : 553 questions en train, 118 en validation, 119 en test.
+* Le dataset d'intentions est distinct de la base de connaissances (`data/kb/`). **Les données de la base de connaissances sont fictives, à des fins de démonstration.**
+* Détails : `docs/DATASET.md` et `reports/eda\_report.txt`.
 
-| Soufiane Boufkran | Deep Learning (BiLSTM) |
+## Résultats
 
-| Salah Eddin Hader | Knowledge Base, entités, interface |
+Modèle : BiLSTM (embedding 100, état caché 128, dropout 0,5, learning rate 0,002, weight decay 1e-4), meilleure époque choisie sur la validation. Métriques calculées par `python -m src.model.evaluate`.
 
+|Jeu|Modèle|Accuracy|Macro-F1|
+|-|-|-|-|
+|Validation (118)|BiLSTM|0,7458|0,736|
+|Validation (118)|TF-IDF + régression logistique|0,7458|0,7496|
+|Test (119)|BiLSTM|0,7311|0,714|
+|Test (119)|TF-IDF + régression logistique|0,7227|0,7202|
 
+Les deux modèles obtiennent des performances comparables. Le jeu de test n'a été évalué qu'une fois, après avoir figé le modèle.
 
-\## Installation (Windows)
+## Limites
 
-&#x20;   python -m venv .venv
+* Dataset petit (environ 20 exemples par intention) et synthétique, uniquement en français.
+* Les intentions `help` et `out\_of\_scope` ont peu d'exemples : certaines questions hors périmètre peuvent atteindre la base de connaissances.
+* La base de connaissances contient des données fictives de démonstration.
 
-&#x20;   .venv\\Scripts\\activate.bat
+## Documentation
 
-&#x20;   pip install -r requirements.txt
-
-
-
-\## Lancement
-
-&#x20;   streamlit run app/streamlit\_app.py
-
-
-
-\## Documentation
-
-\- `docs/CONTRACT.md` : interfaces entre les modules
-
-
-
-\*Les résultats et métriques seront ajoutés après l'entraînement et l'évaluation réels.\*
+* `docs/CONTRACT.md` : interfaces entre les modules
+* `docs/NLP.md` : pipeline NLP
+* `docs/DATASET.md` : construction du dataset
 
