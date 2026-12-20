@@ -1,5 +1,7 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 torch
 pandas
 scikit-learn
 streamlit
+matplotlib
 pytest
