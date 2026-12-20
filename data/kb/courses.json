@@ -1,0 +1,13 @@
+{
+  "demo": false,
+  "source": "Liste des modules fournie par l'étudiant (Salah Eddine Hader)",
+  "records": [
+    {"name": "Tech Web", "aliases": ["Technologies Web", "Web"]},
+    {"name": "Entrepreneuriat et Digitalisation", "aliases": ["Entrepreneuriat", "Digitalisation"]},
+    {"name": "VR", "aliases": ["Réalité virtuelle"]},
+    {"name": "UML"},
+    {"name": "Base de données", "aliases": ["BDD", "SGBD"]},
+    {"name": "AI", "aliases": ["IA", "Intelligence artificielle"]},
+    {"name": "Big Data"}
+  ]
+}

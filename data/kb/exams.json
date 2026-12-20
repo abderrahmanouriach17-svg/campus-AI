@@ -1,0 +1,9 @@
+{
+  "demo": true,
+  "source": "EXEMPLE FICTIF - à remplacer par le calendrier officiel",
+  "records": [
+    {"course": "Base de données", "exam_type": "examen_final", "date": "2027-01-12", "time": "09:00", "room": "Salle exemple 1"},
+    {"course": "UML", "exam_type": "examen_final", "date": "2027-01-14", "time": "09:00", "room": "Salle exemple 1"},
+    {"course": "Big Data", "exam_type": "examen_final", "date": "2027-01-18", "time": "14:00", "room": "Salle exemple 2"}
+  ]
+}
