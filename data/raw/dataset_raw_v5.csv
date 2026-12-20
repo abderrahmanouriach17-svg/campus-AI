@@ -1,0 +1,791 @@
+﻿text,intent,category,source
+Quels sont les cours prévus ce semestre ?,course_list,courses,synthetic
+Je voudrais connaître la liste des matières de ma formation.,course_list,courses,synthetic
+Quelles unités allons-nous étudier cette année ?,course_list,courses,synthetic
+Pouvez-vous me donner les matières du premier semestre ?,course_list,courses,synthetic
+Quels modules sont au programme de cette session ?,course_list,courses,synthetic
+J'aimerais consulter la liste complète des cours.,course_list,courses,synthetic
+Quelles sont les disciplines enseignées dans cette filière ?,course_list,courses,synthetic
+Il y a combien de matières dans notre semestre ?,course_list,courses,synthetic
+Quels enseignements sont prévus pour notre groupe ?,course_list,courses,synthetic
+Où puis-je trouver la liste des modules ?,course_list,courses,synthetic
+Quel est le contenu du cours d'algorithmique ?,course_content,courses,synthetic
+Quels chapitres sont étudiés dans ce module ?,course_content,courses,synthetic
+Je cherche le programme détaillé de cette matière.,course_content,courses,synthetic
+Qu'est-ce qu'on apprend dans le cours de réseaux ?,course_content,courses,synthetic
+Pouvez-vous préciser les notions abordées en programmation ?,course_content,courses,synthetic
+Quels sujets sont inclus dans ce cours ?,course_content,courses,synthetic
+Je voudrais consulter le plan du module.,course_content,courses,synthetic
+De quoi parle le cours de bases de données ?,course_content,courses,synthetic
+Quels sont les objectifs de cette matière ?,course_content,courses,synthetic
+Quel contenu faut-il réviser pour ce module ?,course_content,courses,synthetic
+Qui enseigne le cours d'algorithmique ?,course_teacher,courses,synthetic
+Quel est le nom du professeur de réseaux ?,course_teacher,courses,synthetic
+Je voudrais connaître l'enseignant responsable de ce module.,course_teacher,courses,synthetic
+Qui assure les séances de programmation ?,course_teacher,courses,synthetic
+Quel professeur donne cette matière ?,course_teacher,courses,synthetic
+À qui est confié le cours de bases de données ?,course_teacher,courses,synthetic
+Pouvez-vous m'indiquer le nom de notre enseignant ?,course_teacher,courses,synthetic
+Qui est le responsable pédagogique de ce cours ?,course_teacher,courses,synthetic
+Quel enseignant intervient dans notre groupe pour ce module ?,course_teacher,courses,synthetic
+Je cherche le nom du professeur de cette matière.,course_teacher,courses,synthetic
+Combien de crédits vaut ce module ?,course_credits,courses,synthetic
+Quel est le coefficient du cours d'algorithmique ?,course_credits,courses,synthetic
+Je voudrais connaître le nombre de crédits de cette matière.,course_credits,courses,synthetic
+Quel coefficient est attribué à ce cours ?,course_credits,courses,synthetic
+Cette unité comporte combien de crédits ?,course_credits,courses,synthetic
+Pouvez-vous préciser le coefficient du module ?,course_credits,courses,synthetic
+Quelle est la valeur en crédits de cette matière ?,course_credits,courses,synthetic
+Combien de points de coefficient possède ce cours ?,course_credits,courses,synthetic
+Je cherche les crédits associés à ce module.,course_credits,courses,synthetic
+Quel est le coefficient de cette unité d'enseignement ?,course_credits,courses,synthetic
+Où puis-je télécharger le support du cours ?,course_resources,courses,synthetic
+Existe-t-il des ressources pour réviser ce module ?,course_resources,courses,synthetic
+Je cherche le PDF du cours de réseaux.,course_resources,courses,synthetic
+Comment accéder aux documents pédagogiques ?,course_resources,courses,synthetic
+Pouvez-vous m'indiquer où trouver les supports de cours ?,course_resources,courses,synthetic
+Y a-t-il des exercices disponibles pour cette matière ?,course_resources,courses,synthetic
+Je voudrais consulter les ressources de ce module.,course_resources,courses,synthetic
+Où sont déposés les fichiers du professeur ?,course_resources,courses,synthetic
+Est-ce que les supports du cours sont disponibles en ligne ?,course_resources,courses,synthetic
+Comment obtenir les documents de cette matière ?,course_resources,courses,synthetic
+Comment se déroule l'évaluation de ce module ?,course_evaluation,courses,synthetic
+Quelle est la méthode de notation pour ce cours ?,course_evaluation,courses,synthetic
+Y a-t-il un examen final dans cette matière ?,course_evaluation,courses,synthetic
+Quels sont les contrôles prévus pour ce module ?,course_evaluation,courses,synthetic
+Comment la note de cette unité est-elle calculée ?,course_evaluation,courses,synthetic
+Est-ce que ce cours comporte des travaux pratiques notés ?,course_evaluation,courses,synthetic
+Quelle est la répartition des notes dans cette matière ?,course_evaluation,courses,synthetic
+Pouvez-vous expliquer les modalités d'évaluation ?,course_evaluation,courses,synthetic
+Le contrôle continu compte-t-il dans la note finale ?,course_evaluation,courses,synthetic
+Quels types d'évaluations sont prévus pour ce cours ?,course_evaluation,courses,synthetic
+Quand aura lieu l'examen d'algorithmique ?,exam_date,exams,synthetic
+À quelle date est prévu notre examen ?,exam_date,exams,synthetic
+Je voudrais connaître le jour de l'épreuve de réseaux.,exam_date,exams,synthetic
+Les examens commencent quand ?,exam_date,exams,synthetic
+Quelle est la date de l'examen de ce module ?,exam_date,exams,synthetic
+Pouvez-vous me communiquer le calendrier des examens ?,exam_date,exams,synthetic
+Est-ce que la date du contrôle est fixée ?,exam_date,exams,synthetic
+Quand sommes-nous convoqués pour cette épreuve ?,exam_date,exams,synthetic
+À quel moment se déroulera l'examen final ?,exam_date,exams,synthetic
+Je cherche la date de notre prochain examen.,exam_date,exams,synthetic
+Dans quelle salle se déroulera l'examen ?,exam_location,exams,synthetic
+Où aura lieu l'épreuve d'algorithmique ?,exam_location,exams,synthetic
+Quel est le numéro de la salle d'examen ?,exam_location,exams,synthetic
+Pouvez-vous indiquer le lieu du contrôle ?,exam_location,exams,synthetic
+Dans quel amphithéâtre devons-nous passer l'examen ?,exam_location,exams,synthetic
+Je cherche la salle prévue pour notre épreuve.,exam_location,exams,synthetic
+À quel endroit se tiendra l'examen de réseaux ?,exam_location,exams,synthetic
+Le contrôle aura lieu dans quelle salle ?,exam_location,exams,synthetic
+Quelle salle est réservée pour cet examen ?,exam_location,exams,synthetic
+Où devons-nous nous présenter le jour de l'épreuve ?,exam_location,exams,synthetic
+Quelles sont les consignes à respecter pendant l'examen ?,exam_instructions,exams,synthetic
+Quels documents dois-je apporter le jour de l'épreuve ?,exam_instructions,exams,synthetic
+Est-ce que la calculatrice est autorisée à l'examen ?,exam_instructions,exams,synthetic
+Quelles sont les règles de déroulement du contrôle ?,exam_instructions,exams,synthetic
+Doit-on présenter notre carte d'étudiant pour passer l'examen ?,exam_instructions,exams,synthetic
+Pouvez-vous préciser les consignes de l'épreuve ?,exam_instructions,exams,synthetic
+Quels objets sont autorisés dans la salle d'examen ?,exam_instructions,exams,synthetic
+Y a-t-il des instructions particulières pour cet examen ?,exam_instructions,exams,synthetic
+Combien de temps dure l'épreuve ?,exam_instructions,exams,synthetic
+Quelles précautions faut-il prendre avant le contrôle ?,exam_instructions,exams,synthetic
+Quand les résultats de l'examen seront-ils publiés ?,exam_results,exams,synthetic
+Où puis-je consulter ma note d'examen ?,exam_results,exams,synthetic
+Les résultats du contrôle sont-ils disponibles ?,exam_results,exams,synthetic
+Comment accéder aux résultats des examens ?,exam_results,exams,synthetic
+Je voudrais savoir si les notes sont affichées.,exam_results,exams,synthetic
+À quelle date les résultats seront-ils annoncés ?,exam_results,exams,synthetic
+Sur quelle plateforme peut-on voir les notes ?,exam_results,exams,synthetic
+Est-ce que les résultats de cette épreuve sont sortis ?,exam_results,exams,synthetic
+Comment vérifier mon résultat d'examen ?,exam_results,exams,synthetic
+Je cherche les résultats du dernier contrôle.,exam_results,exams,synthetic
+Quand aura lieu la session de rattrapage ?,exam_retake,exams,synthetic
+Y aura-t-il un examen de rattrapage pour ce module ?,exam_retake,exams,synthetic
+Comment fonctionne la session de rattrapage ?,exam_retake,exams,synthetic
+Qui peut participer au rattrapage ?,exam_retake,exams,synthetic
+Je voudrais connaître la date du rattrapage.,exam_retake,exams,synthetic
+Est-ce qu'une deuxième session est prévue ?,exam_retake,exams,synthetic
+Quelles matières sont concernées par le rattrapage ?,exam_retake,exams,synthetic
+Comment s'inscrire à la session de rattrapage ?,exam_retake,exams,synthetic
+Le rattrapage concerne-t-il tous les étudiants ?,exam_retake,exams,synthetic
+Pouvez-vous expliquer les conditions du rattrapage ?,exam_retake,exams,synthetic
+Quels documents faut-il présenter pour passer l'examen ?,exam_documents,exams,synthetic
+Dois-je apporter ma carte d'étudiant à l'épreuve ?,exam_documents,exams,synthetic
+Quelle pièce justificative est demandée le jour de l'examen ?,exam_documents,exams,synthetic
+Faut-il une convocation pour accéder à la salle ?,exam_documents,exams,synthetic
+Quels papiers sont nécessaires pour l'examen ?,exam_documents,exams,synthetic
+Est-ce que la carte nationale est obligatoire ?,exam_documents,exams,synthetic
+Je voudrais connaître les documents exigés pour le contrôle.,exam_documents,exams,synthetic
+Quels justificatifs dois-je préparer avant l'épreuve ?,exam_documents,exams,synthetic
+Peut-on passer l'examen sans convocation ?,exam_documents,exams,synthetic
+Y a-t-il un document à imprimer avant l'examen ?,exam_documents,exams,synthetic
+Quel est mon emploi du temps de lundi ?,timetable_day,timetable,synthetic
+Quels cours avons-nous demain ?,timetable_day,timetable,synthetic
+À quelle heure commence le premier cours aujourd'hui ?,timetable_day,timetable,synthetic
+Pouvez-vous me donner le programme de la journée ?,timetable_day,timetable,synthetic
+Quels sont les horaires des cours pour mardi ?,timetable_day,timetable,synthetic
+Je voudrais consulter mon planning de jeudi.,timetable_day,timetable,synthetic
+Est-ce que nous avons cours cet après-midi ?,timetable_day,timetable,synthetic
+Quelles séances sont prévues aujourd'hui ?,timetable_day,timetable,synthetic
+À quelle heure se termine ma journée de cours ?,timetable_day,timetable,synthetic
+Quel est le programme de notre groupe pour vendredi ?,timetable_day,timetable,synthetic
+Pouvez-vous afficher l'emploi du temps de la semaine ?,timetable_week,timetable,synthetic
+Quels cours sont prévus cette semaine ?,timetable_week,timetable,synthetic
+Je cherche le planning hebdomadaire de notre groupe.,timetable_week,timetable,synthetic
+Comment consulter l'horaire de toute la semaine ?,timetable_week,timetable,synthetic
+Quelles séances avons-nous du lundi au vendredi ?,timetable_week,timetable,synthetic
+Je voudrais voir mon emploi du temps complet.,timetable_week,timetable,synthetic
+Quel est le programme des cours pour cette semaine ?,timetable_week,timetable,synthetic
+Est-ce que le planning de la semaine est disponible ?,timetable_week,timetable,synthetic
+Pouvez-vous me donner les horaires de tous les jours ?,timetable_week,timetable,synthetic
+Où trouver l'emploi du temps hebdomadaire ?,timetable_week,timetable,synthetic
+Dans quelle salle avons-nous cours ?,timetable_room,timetable,synthetic
+Où se déroule la séance de programmation ?,timetable_room,timetable,synthetic
+Quel est le numéro de la salle pour notre cours ?,timetable_room,timetable,synthetic
+Pouvez-vous m'indiquer la salle de notre groupe ?,timetable_room,timetable,synthetic
+Le cours de réseaux aura lieu dans quel local ?,timetable_room,timetable,synthetic
+Je cherche la salle où se tient le TD.,timetable_room,timetable,synthetic
+Dans quel amphithéâtre est notre prochaine séance ?,timetable_room,timetable,synthetic
+Quelle salle est indiquée sur le planning ?,timetable_room,timetable,synthetic
+Où devons-nous aller pour le cours de demain ?,timetable_room,timetable,synthetic
+Est-ce que la salle du cours est connue ?,timetable_room,timetable,synthetic
+Est-ce que l'emploi du temps a été modifié ?,timetable_changes,timetable,synthetic
+Le cours de demain a-t-il été déplacé ?,timetable_changes,timetable,synthetic
+Y a-t-il un changement d'horaire cette semaine ?,timetable_changes,timetable,synthetic
+Notre séance est-elle annulée ou reportée ?,timetable_changes,timetable,synthetic
+Le professeur a-t-il changé l'heure du cours ?,timetable_changes,timetable,synthetic
+Pouvez-vous confirmer la modification du planning ?,timetable_changes,timetable,synthetic
+Est-ce que la salle du cours a changé ?,timetable_changes,timetable,synthetic
+Je voudrais connaître les dernières modifications de l'emploi du temps.,timetable_changes,timetable,synthetic
+Le cours prévu aujourd'hui est-il maintenu ?,timetable_changes,timetable,synthetic
+Y a-t-il une mise à jour du programme des cours ?,timetable_changes,timetable,synthetic
+Quelles sont les dates des vacances universitaires ?,timetable_calendar,timetable,synthetic
+Je cherche le calendrier académique.,timetable_calendar,timetable,synthetic
+Quand commence le prochain semestre ?,timetable_calendar,timetable,synthetic
+Quel est le calendrier des vacances universitaires ?,timetable_calendar,timetable,synthetic
+Pouvez-vous me donner le calendrier universitaire ?,timetable_calendar,timetable,synthetic
+À quelle date se termine le semestre ?,timetable_calendar,timetable,synthetic
+Quand débute l'année universitaire ?,timetable_calendar,timetable,synthetic
+Quelles sont les dates importantes du calendrier académique ?,timetable_calendar,timetable,synthetic
+Je voudrais connaître les périodes d'études et de vacances.,timetable_calendar,timetable,synthetic
+Où consulter le calendrier de l'année universitaire ?,timetable_calendar,timetable,synthetic
+Quels documents faut-il fournir pour l'inscription ?,registration_documents,registration,synthetic
+Quelles pièces sont nécessaires pour constituer le dossier ?,registration_documents,registration,synthetic
+Je voudrais connaître les documents demandés à l'inscription.,registration_documents,registration,synthetic
+Faut-il fournir une copie du diplôme ?,registration_documents,registration,synthetic
+Quels papiers dois-je préparer pour m'inscrire ?,registration_documents,registration,synthetic
+Pouvez-vous me donner la liste des pièces justificatives ?,registration_documents,registration,synthetic
+Quels documents doivent être déposés au service de scolarité ?,registration_documents,registration,synthetic
+Est-ce qu'une photo est nécessaire pour le dossier ?,registration_documents,registration,synthetic
+Que contient le dossier d'inscription ?,registration_documents,registration,synthetic
+Quels justificatifs sont exigés pour l'inscription ?,registration_documents,registration,synthetic
+Quelle est la date limite d'inscription ?,registration_deadline,registration,synthetic
+Jusqu'à quand peut-on déposer le dossier ?,registration_deadline,registration,synthetic
+Quand se termine la période des inscriptions ?,registration_deadline,registration,synthetic
+Je voudrais connaître le dernier délai pour m'inscrire.,registration_deadline,registration,synthetic
+Les inscriptions sont ouvertes jusqu'à quelle date ?,registration_deadline,registration,synthetic
+Quelle est l'échéance pour le dépôt du dossier ?,registration_deadline,registration,synthetic
+Est-ce que le délai d'inscription est encore valable ?,registration_deadline,registration,synthetic
+À quelle date ferme le portail d'inscription ?,registration_deadline,registration,synthetic
+Quand faut-il finaliser la procédure d'inscription ?,registration_deadline,registration,synthetic
+Pouvez-vous préciser la date de clôture des inscriptions ?,registration_deadline,registration,synthetic
+Quels sont les frais d'inscription ?,registration_fees,registration,synthetic
+Combien coûte l'inscription à la formation ?,registration_fees,registration,synthetic
+Dois-je payer des frais pour renouveler mon inscription ?,registration_fees,registration,synthetic
+Quel montant faut-il régler lors de l'inscription ?,registration_fees,registration,synthetic
+Je voudrais connaître les frais administratifs.,registration_fees,registration,synthetic
+Est-ce que l'inscription est payante ?,registration_fees,registration,synthetic
+Quels frais sont associés au dossier d'inscription ?,registration_fees,registration,synthetic
+Combien faut-il payer pour s'inscrire ?,registration_fees,registration,synthetic
+Y a-t-il des frais supplémentaires à prévoir ?,registration_fees,registration,synthetic
+Quel est le montant des droits d'inscription ?,registration_fees,registration,synthetic
+Comment effectuer la procédure d'inscription ?,registration_procedure,registration,synthetic
+Quelles sont les étapes pour s'inscrire ?,registration_procedure,registration,synthetic
+Où dois-je déposer mon dossier d'inscription ?,registration_procedure,registration,synthetic
+Comment faire une première inscription ?,registration_procedure,registration,synthetic
+Pouvez-vous expliquer la démarche d'inscription ?,registration_procedure,registration,synthetic
+Est-ce que l'inscription se fait en ligne ?,registration_procedure,registration,synthetic
+À quel service faut-il s'adresser pour s'inscrire ?,registration_procedure,registration,synthetic
+Comment valider mon dossier administratif ?,registration_procedure,registration,synthetic
+Je voudrais connaître les étapes de la procédure.,registration_procedure,registration,synthetic
+Quelle démarche suivre pour terminer l'inscription ?,registration_procedure,registration,synthetic
+Comment faire la réinscription pour le prochain semestre ?,registration_reenrollment,registration,synthetic
+Quand commence la période de réinscription ?,registration_reenrollment,registration,synthetic
+Quels documents faut-il pour renouveler son inscription ?,registration_reenrollment,registration,synthetic
+Je voudrais connaître la procédure de réinscription.,registration_reenrollment,registration,synthetic
+Est-ce que les anciens étudiants doivent se réinscrire ?,registration_reenrollment,registration,synthetic
+Quelle est la date limite de réinscription ?,registration_reenrollment,registration,synthetic
+Comment renouveler mon dossier étudiant ?,registration_reenrollment,registration,synthetic
+Faut-il déposer un nouveau dossier chaque année ?,registration_reenrollment,registration,synthetic
+Quelles sont les conditions de réinscription ?,registration_reenrollment,registration,synthetic
+Où effectuer la réinscription administrative ?,registration_reenrollment,registration,synthetic
+Comment obtenir une attestation de scolarité ?,registration_attestation,registration,synthetic
+Où puis-je demander mon attestation d'inscription ?,registration_attestation,registration,synthetic
+Quels documents faut-il pour obtenir une attestation ?,registration_attestation,registration,synthetic
+Combien de temps faut-il pour recevoir l'attestation ?,registration_attestation,registration,synthetic
+À quel service demander un certificat de scolarité ?,registration_attestation,registration,synthetic
+Je voudrais récupérer mon attestation de scolarité.,registration_attestation,registration,synthetic
+Est-ce que l'attestation est disponible ?,registration_attestation,registration,synthetic
+Comment faire une demande d'attestation ?,registration_attestation,registration,synthetic
+Peut-on télécharger l'attestation en ligne ?,registration_attestation,registration,synthetic
+Quand pourrai-je retirer mon certificat de scolarité ?,registration_attestation,registration,synthetic
+Bonjour.,greeting,general,synthetic
+"Salut, j'ai une question.",greeting,general,synthetic
+"Bonsoir, pouvez-vous m'aider ?",greeting,general,synthetic
+"Bonjour, je voudrais un renseignement.",greeting,general,synthetic
+Salut.,greeting,general,synthetic
+Bonsoir.,greeting,general,synthetic
+"Hello, bonjour.",greeting,general,synthetic
+Bonjour le chatbot.,greeting,general,synthetic
+J'espère que vous allez bien.,greeting,general,synthetic
+"Bonsoir, je cherche une information.",greeting,general,synthetic
+Au revoir.,goodbye,general,synthetic
+À bientôt.,goodbye,general,synthetic
+Bonne journée et merci.,goodbye,general,synthetic
+"Je vous laisse, à la prochaine.",goodbye,general,synthetic
+Bonne soirée.,goodbye,general,synthetic
+"Merci, au revoir.",goodbye,general,synthetic
+À plus tard.,goodbye,general,synthetic
+"C'est tout pour moi, bonne journée.",goodbye,general,synthetic
+Bonne continuation.,goodbye,general,synthetic
+À la prochaine fois.,goodbye,general,synthetic
+Merci beaucoup.,thanks,general,synthetic
+Je vous remercie pour votre aide.,thanks,general,synthetic
+Merci pour l'information.,thanks,general,synthetic
+"C'est gentil, merci.",thanks,general,synthetic
+Merci pour votre réponse.,thanks,general,synthetic
+Un grand merci.,thanks,general,synthetic
+"Merci, cela m'aide beaucoup.",thanks,general,synthetic
+Je vous suis reconnaissant.,thanks,general,synthetic
+Merci pour ces précisions.,thanks,general,synthetic
+"Parfait, merci beaucoup.",thanks,general,synthetic
+Que pouvez-vous faire pour moi ?,help,general,synthetic
+Comment utiliser ce chatbot ?,help,general,synthetic
+Quelles informations puis-je demander ?,help,general,synthetic
+Pouvez-vous m'expliquer vos fonctionnalités ?,help,general,synthetic
+J'ai besoin d'aide pour poser une question.,help,general,synthetic
+Quels sujets pouvez-vous traiter ?,help,general,synthetic
+Comment obtenir une information universitaire ?,help,general,synthetic
+Donnez-moi des exemples de questions possibles.,help,general,synthetic
+Sur quels domaines pouvez-vous me renseigner ?,help,general,synthetic
+Comment fonctionne votre assistance ?,help,general,synthetic
+Quelle sera la météo demain à Paris ?,out_of_scope,oos,synthetic
+Qui a gagné le dernier match de football ?,out_of_scope,oos,synthetic
+Donnez-moi une recette de gâteau au chocolat.,out_of_scope,oos,synthetic
+Comment réparer un pneu de voiture ?,out_of_scope,oos,synthetic
+Écrivez-moi un poème sur la mer.,out_of_scope,oos,synthetic
+Quel est le prix d'un billet d'avion pour Madrid ?,out_of_scope,oos,synthetic
+Pouvez-vous me conseiller un film à regarder ?,out_of_scope,oos,synthetic
+Comment créer un compte sur un réseau social ?,out_of_scope,oos,synthetic
+Quelle est la capitale du Japon ?,out_of_scope,oos,synthetic
+Racontez-moi une histoire drôle.,out_of_scope,oos,synthetic
+Quelles matières sont enseignées dans notre filière ?,course_list,courses,synthetic
+Je cherche le programme des modules de cette année.,course_list,courses,synthetic
+Quels sont les enseignements prévus pour le semestre en cours ?,course_list,courses,synthetic
+Est-ce possible de consulter la liste complète des matières ?,course_list,courses,synthetic
+Quels cours figurent dans le programme de notre formation ?,course_list,courses,synthetic
+Je voudrais voir tous les modules de mon semestre.,course_list,courses,synthetic
+Quelles disciplines allons-nous suivre pendant cette année universitaire ?,course_list,courses,synthetic
+Où puis-je trouver le programme des matières de la filière ?,course_list,courses,synthetic
+Pouvez-vous afficher les unités d'enseignement de ce semestre ?,course_list,courses,synthetic
+Quels sont les modules inscrits dans notre cursus ?,course_list,courses,synthetic
+Je souhaite connaître les matières prévues dans notre parcours.,course_list,courses,synthetic
+Existe-t-il une liste des cours de notre spécialité ?,course_list,courses,synthetic
+Quels enseignements sont proposés cette année dans notre formation ?,course_list,courses,synthetic
+Donnez-moi la liste des modules que nous devons étudier.,course_list,courses,synthetic
+Comment consulter les matières de notre semestre ?,course_list,courses,synthetic
+Quelles sont les unités au programme de notre filière cette année ?,course_list,courses,synthetic
+Je voudrais obtenir le détail de la liste des cours.,course_list,courses,synthetic
+Quels modules composent le programme de notre parcours ?,course_list,courses,synthetic
+Est-ce que je peux avoir la liste des matières à suivre ?,course_list,courses,synthetic
+Je cherche les cours prévus dans notre cursus universitaire.,course_list,courses,synthetic
+Quels sujets sont abordés dans le module de programmation ?,course_content,courses,synthetic
+Que doit-on apprendre dans le cours de réseaux informatiques ?,course_content,courses,synthetic
+Quel est le contenu détaillé de cette matière ?,course_content,courses,synthetic
+Quel découpage en chapitres est prévu pour cette matière ?,course_content,courses,synthetic
+Je voudrais connaître les notions traitées pendant ce cours.,course_content,courses,synthetic
+Sur quels thèmes porte le module de bases de données ?,course_content,courses,synthetic
+Quelles compétences ce cours cherche-t-il à développer ?,course_content,courses,synthetic
+Pouvez-vous résumer le programme de ce module ?,course_content,courses,synthetic
+Quels concepts sont prévus dans le contenu de la matière ?,course_content,courses,synthetic
+Que comprend exactement le cours de développement web ?,course_content,courses,synthetic
+Quels sont les principaux chapitres de cette unité ?,course_content,courses,synthetic
+Je cherche le plan du cours pour cette matière.,course_content,courses,synthetic
+Quelles notions devons-nous maîtriser à la fin du module ?,course_content,courses,synthetic
+Le cours contient-il une partie pratique et une partie théorique ?,course_content,courses,synthetic
+Quels thèmes seront étudiés durant les séances de ce module ?,course_content,courses,synthetic
+Je voudrais consulter le syllabus de cette matière.,course_content,courses,synthetic
+Quel programme pédagogique est prévu pour ce cours ?,course_content,courses,synthetic
+Quelles parties composent le contenu de cette unité d'enseignement ?,course_content,courses,synthetic
+Est-ce que le contenu du module est disponible en ligne ?,course_content,courses,synthetic
+Pouvez-vous préciser les sujets inclus dans cette matière ?,course_content,courses,synthetic
+Quel enseignant assure le cours de programmation ?,course_teacher,courses,synthetic
+Qui est responsable de ce module cette année ?,course_teacher,courses,synthetic
+Je voudrais connaître le nom du professeur de cette matière.,course_teacher,courses,synthetic
+À quel enseignant dois-je m'adresser pour ce cours ?,course_teacher,courses,synthetic
+Qui dispense les séances de réseaux informatiques ?,course_teacher,courses,synthetic
+Pouvez-vous me dire qui enseigne cette unité ?,course_teacher,courses,synthetic
+Quel est le professeur chargé du module de bases de données ?,course_teacher,courses,synthetic
+Comment connaître l'enseignant affecté à chaque matière ?,course_teacher,courses,synthetic
+Qui intervient dans le cours de développement web ?,course_teacher,courses,synthetic
+Je cherche le nom de notre enseignant pour ce semestre.,course_teacher,courses,synthetic
+Quel professeur est chargé de cette unité d'enseignement ?,course_teacher,courses,synthetic
+Est-ce que le nom du responsable du cours est disponible ?,course_teacher,courses,synthetic
+Qui donne les travaux dirigés de cette matière ?,course_teacher,courses,synthetic
+Quel enseignant encadre les travaux pratiques du module ?,course_teacher,courses,synthetic
+À qui appartient la responsabilité pédagogique de ce cours ?,course_teacher,courses,synthetic
+Je souhaite identifier le professeur de notre module.,course_teacher,courses,synthetic
+Qui assure l'enseignement de cette matière dans notre filière ?,course_teacher,courses,synthetic
+Pouvez-vous indiquer le nom de l'intervenant pour ce cours ?,course_teacher,courses,synthetic
+Comment trouver les enseignants de nos différents modules ?,course_teacher,courses,synthetic
+Quel est le nom du formateur chargé de cette matière ?,course_teacher,courses,synthetic
+Combien de crédits rapporte ce module ?,course_credits,courses,synthetic
+Combien de crédits universitaires sont attribués à cette unité ?,course_credits,courses,synthetic
+Je voudrais connaître le nombre de crédits de notre cours.,course_credits,courses,synthetic
+Combien de crédits ECTS sont associés à cette unité ?,course_credits,courses,synthetic
+Quel poids en crédits possède ce module dans le semestre ?,course_credits,courses,synthetic
+Cette matière vaut combien de crédits ?,course_credits,courses,synthetic
+Où puis-je consulter les crédits attribués à chaque cours ?,course_credits,courses,synthetic
+Quel est le total de crédits prévu pour ce module ?,course_credits,courses,synthetic
+Pouvez-vous préciser les crédits de cette unité d'enseignement ?,course_credits,courses,synthetic
+Combien de crédits dois-je valider dans cette matière ?,course_credits,courses,synthetic
+Quelle part de crédits représente ce cours dans le semestre ?,course_credits,courses,synthetic
+Le nombre de crédits du module est-il indiqué dans le programme ?,course_credits,courses,synthetic
+Je cherche la valeur des crédits de cette unité.,course_credits,courses,synthetic
+Combien de points de crédit sont affectés à ce cours ?,course_credits,courses,synthetic
+Quel est le coefficient en crédits de cette matière ?,course_credits,courses,synthetic
+Comment connaître les crédits associés à nos modules ?,course_credits,courses,synthetic
+Cette unité d'enseignement correspond à combien de crédits ?,course_credits,courses,synthetic
+Je souhaite vérifier le nombre de crédits de mon module.,course_credits,courses,synthetic
+Quel nombre de crédits est prévu pour cette matière ?,course_credits,courses,synthetic
+Pouvez-vous me donner l'information sur les crédits du cours ?,course_credits,courses,synthetic
+Où trouver les supports de cours de cette matière ?,course_resources,courses,synthetic
+Les documents du module sont-ils disponibles en téléchargement ?,course_resources,courses,synthetic
+Je cherche les fichiers PDF utilisés pendant le cours.,course_resources,courses,synthetic
+Sur quelle plateforme l'enseignant partage-t-il les ressources ?,course_resources,courses,synthetic
+Comment accéder aux documents pédagogiques du module ?,course_resources,courses,synthetic
+Existe-t-il des exercices pour accompagner ce cours ?,course_resources,courses,synthetic
+Où puis-je récupérer les diapositives du professeur ?,course_resources,courses,synthetic
+Les ressources de cette matière sont-elles accessibles en ligne ?,course_resources,courses,synthetic
+Je voudrais consulter les références recommandées pour ce module.,course_resources,courses,synthetic
+Comment obtenir les travaux pratiques et leurs énoncés ?,course_resources,courses,synthetic
+Y a-t-il des tutoriels liés au contenu de ce cours ?,course_resources,courses,synthetic
+Pouvez-vous m'indiquer où se trouvent les fichiers du module ?,course_resources,courses,synthetic
+Je cherche les ressources numériques de notre matière.,course_resources,courses,synthetic
+Est-ce que les cours sont déposés sur une plateforme pédagogique ?,course_resources,courses,synthetic
+Où télécharger les fiches et les exercices de cette unité ?,course_resources,courses,synthetic
+Quels documents sont disponibles pour réviser ce module ?,course_resources,courses,synthetic
+Comment retrouver les présentations utilisées en classe ?,course_resources,courses,synthetic
+Je voudrais accéder aux ressources complémentaires du cours.,course_resources,courses,synthetic
+Les anciens sujets d'exercices sont-ils disponibles pour cette matière ?,course_resources,courses,synthetic
+Sur quel espace peut-on consulter les supports pédagogiques ?,course_resources,courses,synthetic
+Comment se déroule l'évaluation dans ce module ?,course_evaluation,courses,synthetic
+Quels sont les éléments pris en compte dans la note finale ?,course_evaluation,courses,synthetic
+Est-ce que cette matière comporte un examen final ?,course_evaluation,courses,synthetic
+Quelle est la répartition entre contrôle continu et examen ?,course_evaluation,courses,synthetic
+Comment la note de ce cours est-elle calculée ?,course_evaluation,courses,synthetic
+Y aura-t-il des devoirs surveillés dans ce module ?,course_evaluation,courses,synthetic
+Quels types d'épreuves sont prévus pour cette matière ?,course_evaluation,courses,synthetic
+Le projet compte-t-il dans l'évaluation du cours ?,course_evaluation,courses,synthetic
+Quelle importance ont les travaux pratiques dans la note finale ?,course_evaluation,courses,synthetic
+Je voudrais connaître les modalités d'évaluation de cette unité.,course_evaluation,courses,synthetic
+Combien de contrôles sont organisés pendant le semestre ?,course_evaluation,courses,synthetic
+Est-ce que la présence participe à la note de ce module ?,course_evaluation,courses,synthetic
+Quels critères seront utilisés pour évaluer les étudiants ?,course_evaluation,courses,synthetic
+Comment se fait la validation de cette matière ?,course_evaluation,courses,synthetic
+Le module est-il évalué par un examen ou par des projets ?,course_evaluation,courses,synthetic
+Quelle est la méthode de notation appliquée à ce cours ?,course_evaluation,courses,synthetic
+Les exercices réalisés en classe sont-ils notés ?,course_evaluation,courses,synthetic
+Pouvez-vous expliquer le système d'évaluation de cette matière ?,course_evaluation,courses,synthetic
+Y a-t-il une évaluation pratique pour ce module ?,course_evaluation,courses,synthetic
+Quels travaux devons-nous réaliser pour être évalués dans ce cours ?,course_evaluation,courses,synthetic
+À quelle date est programmé l'examen de fin de semestre ?,exam_date,exams,synthetic
+Quand devons-nous passer l'épreuve de ce cours ?,exam_date,exams,synthetic
+Le calendrier des examens a-t-il été publié ?,exam_date,exams,synthetic
+Quel jour aura lieu le contrôle de mathématiques ?,exam_date,exams,synthetic
+Je cherche la date exacte de l'épreuve finale.,exam_date,exams,synthetic
+Les examens sont prévus pour quelle semaine ?,exam_date,exams,synthetic
+À quel moment est fixée l'évaluation de ce module ?,exam_date,exams,synthetic
+Quand est-ce que notre groupe passe l'examen ?,exam_date,exams,synthetic
+Est-ce que l'épreuve aura lieu avant les vacances ?,exam_date,exams,synthetic
+Pouvez-vous vérifier le jour prévu pour notre examen ?,exam_date,exams,synthetic
+Quelle date figure sur la convocation de l'examen ?,exam_date,exams,synthetic
+Quand est organisée la première session d'examens ?,exam_date,exams,synthetic
+À quelle période sont programmées les épreuves écrites ?,exam_date,exams,synthetic
+Je voudrais connaître la date du contrôle de cette matière.,exam_date,exams,synthetic
+Le planning des examens indique quelle date pour ce module ?,exam_date,exams,synthetic
+Est-ce que l'examen est prévu cette semaine ou la suivante ?,exam_date,exams,synthetic
+Quand se tiendra l'épreuve de fin de module ?,exam_date,exams,synthetic
+À quelle date notre classe est-elle convoquée pour l'examen ?,exam_date,exams,synthetic
+"Je n'ai pas trouvé la date de l'épreuve, où est-elle indiquée ?",exam_date,exams,synthetic
+Pouvez-vous confirmer la date prévue pour le contrôle final ?,exam_date,exams,synthetic
+Dans quel bâtiment se trouve la salle de l'examen ?,exam_location,exams,synthetic
+À quel endroit doit-on passer l'épreuve ?,exam_location,exams,synthetic
+Quel local est indiqué pour notre examen final ?,exam_location,exams,synthetic
+Est-ce que l'examen se déroule dans notre salle habituelle ?,exam_location,exams,synthetic
+Pouvez-vous préciser le bâtiment où aura lieu le contrôle ?,exam_location,exams,synthetic
+Dans quelle salle notre groupe est-il convoqué ?,exam_location,exams,synthetic
+Où se trouve le centre d'examen pour cette épreuve ?,exam_location,exams,synthetic
+Le numéro de salle est-il affiché quelque part ?,exam_location,exams,synthetic
+Je voudrais vérifier le lieu de notre examen.,exam_location,exams,synthetic
+Est-ce que nous passerons l'épreuve dans un amphithéâtre ?,exam_location,exams,synthetic
+Quel bloc devons-nous rejoindre pour l'examen ?,exam_location,exams,synthetic
+Sur quelle salle porte la convocation d'examen ?,exam_location,exams,synthetic
+Le contrôle aura lieu dans quel bâtiment de l'établissement ?,exam_location,exams,synthetic
+Où dois-je me rendre pour passer l'épreuve de demain ?,exam_location,exams,synthetic
+Est-ce que le lieu de l'examen a été communiqué ?,exam_location,exams,synthetic
+Pouvez-vous me dire où se tiendra l'épreuve de notre module ?,exam_location,exams,synthetic
+Dans quel local les étudiants de notre groupe doivent-ils se présenter ?,exam_location,exams,synthetic
+Je cherche l'emplacement de la salle réservée à l'examen.,exam_location,exams,synthetic
+Le lieu de passage est-il le même pour tous les groupes ?,exam_location,exams,synthetic
+Quelle salle est mentionnée pour notre session d'examen ?,exam_location,exams,synthetic
+Faut-il arriver en avance avant le début de l'examen ?,exam_instructions,exams,synthetic
+Est-ce qu'on a le droit d'utiliser une calculatrice scientifique ?,exam_instructions,exams,synthetic
+Quelles règles faut-il suivre une fois dans la salle ?,exam_instructions,exams,synthetic
+Peut-on garder son téléphone éteint avec soi pendant l'épreuve ?,exam_instructions,exams,synthetic
+Y a-t-il des consignes concernant les retards à l'examen ?,exam_instructions,exams,synthetic
+Doit-on écrire le numéro d'étudiant sur chaque feuille ?,exam_instructions,exams,synthetic
+Quel matériel est permis pour cette épreuve ?,exam_instructions,exams,synthetic
+Est-il interdit de sortir avant la fin du contrôle ?,exam_instructions,exams,synthetic
+Comment se passe l'entrée des étudiants dans la salle d'examen ?,exam_instructions,exams,synthetic
+Les brouillons sont-ils distribués par les surveillants ?,exam_instructions,exams,synthetic
+Est-ce qu'une pièce d'identité est obligatoire pendant l'épreuve ?,exam_instructions,exams,synthetic
+Quelles consignes concernent les copies d'examen ?,exam_instructions,exams,synthetic
+Peut-on utiliser un dictionnaire pendant le test ?,exam_instructions,exams,synthetic
+Que doit-on faire si on remarque une erreur dans le sujet ?,exam_instructions,exams,synthetic
+Y a-t-il des règles particulières pour les examens pratiques ?,exam_instructions,exams,synthetic
+Est-ce qu'on doit respecter une tenue ou un équipement spécifique ?,exam_instructions,exams,synthetic
+Les montres connectées sont-elles autorisées dans la salle ?,exam_instructions,exams,synthetic
+Comment faut-il remettre sa copie à la fin de l'épreuve ?,exam_instructions,exams,synthetic
+Quelles sont les règles en cas de besoin de quitter la salle ?,exam_instructions,exams,synthetic
+Pouvez-vous rappeler les consignes à lire avant de commencer ?,exam_instructions,exams,synthetic
+Les notes de la dernière session sont-elles affichées ?,exam_results,exams,synthetic
+Quand pourra-t-on consulter les notes du semestre ?,exam_results,exams,synthetic
+Je voudrais savoir si les résultats sont déjà en ligne.,exam_results,exams,synthetic
+Comment connaître le résultat obtenu à cette épreuve ?,exam_results,exams,synthetic
+Le relevé des notes est-il disponible sur la plateforme ?,exam_results,exams,synthetic
+À quel endroit l'administration publie-t-elle les résultats ?,exam_results,exams,synthetic
+Est-ce que les résultats sont communiqués par groupe ?,exam_results,exams,synthetic
+Je cherche la date d'affichage des résultats d'examen.,exam_results,exams,synthetic
+Comment vérifier si mon examen a été validé ?,exam_results,exams,synthetic
+Les résultats provisoires ont-ils été annoncés ?,exam_results,exams,synthetic
+Peut-on consulter les notes avec notre compte étudiant ?,exam_results,exams,synthetic
+Quand seront disponibles les résultats du contrôle continu ?,exam_results,exams,synthetic
+"Je n'arrive pas à trouver mon résultat, où regarder ?",exam_results,exams,synthetic
+Est-ce que les notes sont affichées au département ?,exam_results,exams,synthetic
+Comment obtenir le relevé après la publication des résultats ?,exam_results,exams,synthetic
+Les résultats de la session normale sont-ils publiés ?,exam_results,exams,synthetic
+Y a-t-il une annonce concernant la publication des notes ?,exam_results,exams,synthetic
+Quand l'administration communiquera-t-elle les résultats finaux ?,exam_results,exams,synthetic
+Est-ce possible de consulter le résultat d'un seul module ?,exam_results,exams,synthetic
+Sur quel site les étudiants peuvent-ils voir leurs résultats ?,exam_results,exams,synthetic
+Quelles sont les conditions pour accéder à la deuxième session ?,exam_retake,exams,synthetic
+"Si je ne valide pas un module, puis-je le repasser ?",exam_retake,exams,synthetic
+Comment savoir si je suis concerné par le rattrapage ?,exam_retake,exams,synthetic
+Est-ce qu'un étudiant absent peut participer à la session de rattrapage ?,exam_retake,exams,synthetic
+Combien de modules peut-on repasser en deuxième session ?,exam_retake,exams,synthetic
+Le rattrapage est-il organisé après l'affichage des résultats ?,exam_retake,exams,synthetic
+Dois-je faire une demande pour passer le rattrapage ?,exam_retake,exams,synthetic
+Est-ce que la note de rattrapage remplace celle de la première session ?,exam_retake,exams,synthetic
+Quels étudiants sont autorisés à passer la deuxième session ?,exam_retake,exams,synthetic
+Quand sera communiqué le programme des examens de rattrapage ?,exam_retake,exams,synthetic
+Y a-t-il une session de rattrapage pour chaque matière ?,exam_retake,exams,synthetic
+Comment se déroule l'épreuve de la deuxième session ?,exam_retake,exams,synthetic
+Est-ce que je peux repasser un examen si ma note est insuffisante ?,exam_retake,exams,synthetic
+Faut-il s'inscrire pour participer aux examens de rattrapage ?,exam_retake,exams,synthetic
+Les dates du rattrapage sont-elles différentes de la session normale ?,exam_retake,exams,synthetic
+Quel est le délai entre les résultats et le rattrapage ?,exam_retake,exams,synthetic
+Peut-on repasser plusieurs matières pendant la même session ?,exam_retake,exams,synthetic
+Je voudrais connaître les modalités de la deuxième session.,exam_retake,exams,synthetic
+Est-ce que les étudiants ajournés reçoivent une convocation ?,exam_retake,exams,synthetic
+Comment consulter la liste des matières à repasser ?,exam_retake,exams,synthetic
+Est-ce que la convocation doit être imprimée avant l'examen ?,exam_documents,exams,synthetic
+Quels justificatifs présenter au surveillant à l'entrée ?,exam_documents,exams,synthetic
+Faut-il apporter une pièce d'identité en plus de la carte étudiant ?,exam_documents,exams,synthetic
+Le reçu d'inscription est-il accepté comme justificatif ?,exam_documents,exams,synthetic
+Doit-on présenter un document pour accéder à la salle d'examen ?,exam_documents,exams,synthetic
+Quels papiers sont à préparer avant le jour de l'épreuve ?,exam_documents,exams,synthetic
+Est-ce qu'une convocation numérique suffit pour entrer ?,exam_documents,exams,synthetic
+Je voudrais vérifier les pièces demandées pour l'examen.,exam_documents,exams,synthetic
+Faut-il déposer un document administratif avant de passer l'épreuve ?,exam_documents,exams,synthetic
+Quel justificatif prouve que je suis inscrit à l'examen ?,exam_documents,exams,synthetic
+Peut-on présenter une copie de la carte étudiant ?,exam_documents,exams,synthetic
+Les étudiants doivent-ils imprimer leur convocation individuellement ?,exam_documents,exams,synthetic
+Quel document faut-il montrer aux surveillants ?,exam_documents,exams,synthetic
+Est-ce que le passeport peut remplacer la carte d'étudiant ?,exam_documents,exams,synthetic
+Y a-t-il un formulaire à remplir avant l'épreuve ?,exam_documents,exams,synthetic
+Quels documents sont obligatoires le jour du contrôle ?,exam_documents,exams,synthetic
+Dois-je récupérer ma convocation auprès de la scolarité ?,exam_documents,exams,synthetic
+Une attestation de scolarité est-elle demandée pour l'examen ?,exam_documents,exams,synthetic
+Comment télécharger le document de convocation ?,exam_documents,exams,synthetic
+Est-ce que je dois préparer des pièces particulières pour entrer à l'examen ?,exam_documents,exams,synthetic
+Quels cours avons-nous aujourd'hui ?,timetable_day,timetable,synthetic
+Peux-tu me donner les matières prévues pour ce lundi ?,timetable_day,timetable,synthetic
+À quelle heure commence notre première séance demain ?,timetable_day,timetable,synthetic
+Quel est le programme des cours de jeudi ?,timetable_day,timetable,synthetic
+Est-ce qu'on a cours cet après-midi ?,timetable_day,timetable,synthetic
+Quelles séances sont prévues pour notre groupe vendredi ?,timetable_day,timetable,synthetic
+Je voudrais consulter l'emploi du temps de la journée.,timetable_day,timetable,synthetic
+Y a-t-il un cours prévu demain matin ?,timetable_day,timetable,synthetic
+Quels modules sont programmés pour aujourd'hui ?,timetable_day,timetable,synthetic
+À quelle heure se termine notre dernière séance du jour ?,timetable_day,timetable,synthetic
+Notre groupe a-t-il des cours mercredi ?,timetable_day,timetable,synthetic
+Quel est le planning de la journée pour les étudiants de première année ?,timetable_day,timetable,synthetic
+Peux-tu vérifier si nous avons une séance ce matin ?,timetable_day,timetable,synthetic
+Combien de cours sont prévus pour notre groupe aujourd'hui ?,timetable_day,timetable,synthetic
+Quelle matière est programmée en premier demain ?,timetable_day,timetable,synthetic
+Est-ce que notre journée de cours est terminée après midi ?,timetable_day,timetable,synthetic
+Je cherche les horaires des séances prévues pour mardi.,timetable_day,timetable,synthetic
+Quels enseignements sont inscrits au programme de ce jour ?,timetable_day,timetable,synthetic
+Notre emploi du temps prévoit-il un cours en fin de journée ?,timetable_day,timetable,synthetic
+Peux-tu m'indiquer les heures de cours pour aujourd'hui ?,timetable_day,timetable,synthetic
+Peux-tu me montrer l'emploi du temps de toute la semaine ?,timetable_week,timetable,synthetic
+Quels cours avons-nous du lundi au vendredi ?,timetable_week,timetable,synthetic
+Je voudrais connaître notre planning hebdomadaire.,timetable_week,timetable,synthetic
+Quelles matières sont prévues cette semaine pour notre groupe ?,timetable_week,timetable,synthetic
+Où consulter le calendrier des séances de la semaine ?,timetable_week,timetable,synthetic
+Combien d'heures de cours avons-nous cette semaine ?,timetable_week,timetable,synthetic
+Peux-tu résumer notre programme pour la semaine prochaine ?,timetable_week,timetable,synthetic
+Quels sont les jours où nous avons cours cette semaine ?,timetable_week,timetable,synthetic
+Je cherche la répartition des modules sur la semaine.,timetable_week,timetable,synthetic
+Notre planning hebdomadaire est-il déjà disponible ?,timetable_week,timetable,synthetic
+Quelles séances sont prévues chaque jour cette semaine ?,timetable_week,timetable,synthetic
+Est-ce que l'emploi du temps de la semaine prochaine a été publié ?,timetable_week,timetable,synthetic
+Je voudrais voir les horaires de tous les cours de la semaine.,timetable_week,timetable,synthetic
+Quels jours sommes-nous libres selon le planning hebdomadaire ?,timetable_week,timetable,synthetic
+Peux-tu me donner le programme complet de notre semaine ?,timetable_week,timetable,synthetic
+Y a-t-il des travaux pratiques prévus cette semaine ?,timetable_week,timetable,synthetic
+Comment sont répartis les cours sur les cinq jours ?,timetable_week,timetable,synthetic
+Je veux vérifier les séances programmées pour la semaine en cours.,timetable_week,timetable,synthetic
+Quel est le planning hebdomadaire de notre filière ?,timetable_week,timetable,synthetic
+Est-ce possible d'obtenir une vue globale des cours de la semaine ?,timetable_week,timetable,synthetic
+Dans quelle salle aura lieu notre prochain cours ?,timetable_room,timetable,synthetic
+Quel numéro de salle est prévu pour le TD de demain ?,timetable_room,timetable,synthetic
+Dans quel espace est organisée la séance de programmation ?,timetable_room,timetable,synthetic
+Peux-tu m'indiquer le local attribué à notre groupe ?,timetable_room,timetable,synthetic
+Le cours de réseaux aura lieu dans quel amphithéâtre ?,timetable_room,timetable,synthetic
+Je cherche la salle réservée pour le TP.,timetable_room,timetable,synthetic
+Est-ce que la salle du cours a été précisée dans le planning ?,timetable_room,timetable,synthetic
+Dans quel bâtiment se trouve notre prochaine salle ?,timetable_room,timetable,synthetic
+La séance de mathématiques est prévue dans quel local ?,timetable_room,timetable,synthetic
+Où devons-nous nous présenter pour le prochain cours ?,timetable_room,timetable,synthetic
+Est-ce que toutes les séances se déroulent dans la même salle ?,timetable_room,timetable,synthetic
+Quel espace est affecté à notre groupe cet après-midi ?,timetable_room,timetable,synthetic
+Peux-tu vérifier le numéro de la salle dans l'emploi du temps ?,timetable_room,timetable,synthetic
+La salle habituelle a-t-elle changé pour ce module ?,timetable_room,timetable,synthetic
+Où se tiendra le prochain travail pratique ?,timetable_room,timetable,synthetic
+Quel amphithéâtre est indiqué pour le cours magistral ?,timetable_room,timetable,synthetic
+Je voudrais connaître le bâtiment et la salle de notre séance.,timetable_room,timetable,synthetic
+La salle du cours de demain est-elle affichée ?,timetable_room,timetable,synthetic
+Dans quel local notre professeur nous attend-il ?,timetable_room,timetable,synthetic
+Où trouver l'information sur les salles attribuées aux cours ?,timetable_room,timetable,synthetic
+Est-ce qu'il y a eu une modification de l'emploi du temps ?,timetable_changes,timetable,synthetic
+Notre cours de demain a-t-il été déplacé ?,timetable_changes,timetable,synthetic
+Le professeur a-t-il annoncé un changement d'horaire ?,timetable_changes,timetable,synthetic
+Une séance a-t-elle été annulée cette semaine ?,timetable_changes,timetable,synthetic
+Pourquoi le planning de notre groupe a-t-il changé ?,timetable_changes,timetable,synthetic
+Le cours prévu à 10 heures est-il toujours maintenu ?,timetable_changes,timetable,synthetic
+Y a-t-il une nouvelle version de l'emploi du temps ?,timetable_changes,timetable,synthetic
+Notre séance de l'après-midi a-t-elle été reportée ?,timetable_changes,timetable,synthetic
+Comment être informé des changements de salles ou d'horaires ?,timetable_changes,timetable,synthetic
+Est-ce que le cours de vendredi a été remplacé par une autre séance ?,timetable_changes,timetable,synthetic
+Le changement annoncé concerne-t-il tous les groupes ?,timetable_changes,timetable,synthetic
+Je voudrais vérifier les dernières mises à jour du planning.,timetable_changes,timetable,synthetic
+Une séance supplémentaire a-t-elle été ajoutée ?,timetable_changes,timetable,synthetic
+Le cours annulé sera-t-il reprogrammé à une autre date ?,timetable_changes,timetable,synthetic
+Est-ce que l'horaire du TD a été modifié ?,timetable_changes,timetable,synthetic
+Notre salle a-t-elle changé depuis la publication du planning ?,timetable_changes,timetable,synthetic
+Où consulter les annonces concernant les changements de cours ?,timetable_changes,timetable,synthetic
+Le planning affiché est-il toujours valable après la dernière annonce ?,timetable_changes,timetable,synthetic
+Est-ce qu'un enseignant a échangé son créneau avec un autre ?,timetable_changes,timetable,synthetic
+Peux-tu me dire si des changements ont été apportés cette semaine ?,timetable_changes,timetable,synthetic
+Où puis-je consulter le calendrier universitaire ?,timetable_calendar,timetable,synthetic
+Quand commencent les vacances selon le calendrier académique ?,timetable_calendar,timetable,synthetic
+Je cherche les dates importantes de l'année universitaire.,timetable_calendar,timetable,synthetic
+À quelle date débute le prochain semestre ?,timetable_calendar,timetable,synthetic
+Le calendrier des périodes d'examens est-il disponible ?,timetable_calendar,timetable,synthetic
+Quand se termine officiellement l'année universitaire ?,timetable_calendar,timetable,synthetic
+Où trouver les dates de rentrée et de fin des cours ?,timetable_calendar,timetable,synthetic
+Quelles sont les périodes de congé prévues cette année ?,timetable_calendar,timetable,synthetic
+Le calendrier académique indique-t-il les jours fériés ?,timetable_calendar,timetable,synthetic
+Je voudrais télécharger le calendrier de l'établissement.,timetable_calendar,timetable,synthetic
+Quand est prévue la reprise des cours après les vacances ?,timetable_calendar,timetable,synthetic
+Quelles dates faut-il retenir pour ce semestre ?,timetable_calendar,timetable,synthetic
+Existe-t-il un calendrier officiel des activités universitaires ?,timetable_calendar,timetable,synthetic
+À quelle période est programmée la pause entre les semestres ?,timetable_calendar,timetable,synthetic
+Le calendrier des examens et des vacances est-il publié ?,timetable_calendar,timetable,synthetic
+Où consulter les dates de début et de fin des semestres ?,timetable_calendar,timetable,synthetic
+Quand aura lieu la rentrée pour la prochaine année ?,timetable_calendar,timetable,synthetic
+Je cherche le calendrier annuel de notre établissement.,timetable_calendar,timetable,synthetic
+Quelles sont les échéances universitaires prévues cette année ?,timetable_calendar,timetable,synthetic
+Est-ce que l'administration a partagé le calendrier académique ?,timetable_calendar,timetable,synthetic
+Quels documents dois-je fournir pour m'inscrire à l'EST ?,registration_documents,registration,synthetic
+La copie de la carte nationale est-elle obligatoire ?,registration_documents,registration,synthetic
+Faut-il déposer les originaux des diplômes ?,registration_documents,registration,synthetic
+Quels papiers sont demandés dans le dossier ?,registration_documents,registration,synthetic
+Dois-je joindre des photos d'identité ?,registration_documents,registration,synthetic
+Un extrait d'acte de naissance est-il nécessaire ?,registration_documents,registration,synthetic
+Comment savoir si mon dossier est complet ?,registration_documents,registration,synthetic
+Faut-il fournir une attestation de réussite ?,registration_documents,registration,synthetic
+Dois-je ajouter mes relevés de notes ?,registration_documents,registration,synthetic
+Combien de copies de la carte nationale faut-il ?,registration_documents,registration,synthetic
+Les documents doivent-ils être légalisés ?,registration_documents,registration,synthetic
+Puis-je déposer une copie provisoire du diplôme ?,registration_documents,registration,synthetic
+Une photo récente est-elle exigée ?,registration_documents,registration,synthetic
+Quels justificatifs apporter le jour du dépôt ?,registration_documents,registration,synthetic
+Le dossier contient-il un formulaire à remplir ?,registration_documents,registration,synthetic
+Dois-je fournir une enveloppe avec mes documents ?,registration_documents,registration,synthetic
+Le relevé du baccalauréat est-il obligatoire ?,registration_documents,registration,synthetic
+Peut-on déposer un dossier incomplet ?,registration_documents,registration,synthetic
+Où trouver la liste des documents nécessaires ?,registration_documents,registration,synthetic
+Quels documents supplémentaires sont demandés aux étudiants étrangers ?,registration_documents,registration,synthetic
+Quelle est la date limite pour déposer le dossier ?,registration_deadline,registration,synthetic
+Jusqu'à quand peut-on finaliser l'inscription ?,registration_deadline,registration,synthetic
+À quelle date les inscriptions administratives seront-elles clôturées ?,registration_deadline,registration,synthetic
+La date limite d'inscription a-t-elle été annoncée ?,registration_deadline,registration,synthetic
+Peut-on déposer le dossier après la date officielle ?,registration_deadline,registration,synthetic
+Quelle est la dernière journée pour s'inscrire ?,registration_deadline,registration,synthetic
+Quand commencent les inscriptions administratives ?,registration_deadline,registration,synthetic
+Quand faut-il remettre les documents ?,registration_deadline,registration,synthetic
+Le délai d'inscription a-t-il été prolongé ?,registration_deadline,registration,synthetic
+Comment connaître la date limite de réinscription ?,registration_deadline,registration,synthetic
+Les inscriptions restent-elles ouvertes toute la semaine ?,registration_deadline,registration,synthetic
+Quand ferme la plateforme d'inscription ?,registration_deadline,registration,synthetic
+Existe-t-il un délai spécial pour les nouveaux étudiants ?,registration_deadline,registration,synthetic
+Quel est le délai pour compléter un dossier incomplet ?,registration_deadline,registration,synthetic
+Peut-on demander un délai supplémentaire ?,registration_deadline,registration,synthetic
+Quand les inscriptions des retardataires seront-elles fermées ?,registration_deadline,registration,synthetic
+Quand faut-il terminer la procédure d'inscription ?,registration_deadline,registration,synthetic
+La date limite dépend-elle de la filière ?,registration_deadline,registration,synthetic
+Y a-t-il une date différente pour le dépôt physique ?,registration_deadline,registration,synthetic
+Où consulter le calendrier officiel des inscriptions ?,registration_deadline,registration,synthetic
+Quels sont les frais à payer lors de l'inscription ?,registration_fees,registration,synthetic
+L'inscription à l'EST est-elle payante ?,registration_fees,registration,synthetic
+Quel montant faut-il régler pour finaliser l'inscription ?,registration_fees,registration,synthetic
+Y a-t-il des frais de dossier ?,registration_fees,registration,synthetic
+Comment payer les frais d'inscription ?,registration_fees,registration,synthetic
+Le paiement se fait-il en ligne ou à l'établissement ?,registration_fees,registration,synthetic
+Un reçu est-il délivré après le paiement ?,registration_fees,registration,synthetic
+Quel est le montant des frais administratifs universitaires ?,registration_fees,registration,synthetic
+Dois-je payer des frais supplémentaires ?,registration_fees,registration,synthetic
+Les frais sont-ils identiques pour toutes les filières ?,registration_fees,registration,synthetic
+Peut-on payer les frais en plusieurs fois ?,registration_fees,registration,synthetic
+Quel justificatif présenter après le paiement ?,registration_fees,registration,synthetic
+Les frais sont-ils remboursables en cas de désistement ?,registration_fees,registration,synthetic
+Le paiement par carte bancaire est-il accepté ?,registration_fees,registration,synthetic
+À quel service dois-je m'adresser pour payer ?,registration_fees,registration,synthetic
+Existe-t-il une exonération des frais ?,registration_fees,registration,synthetic
+Comment vérifier que mon paiement est enregistré ?,registration_fees,registration,synthetic
+Faut-il payer avant de déposer le dossier ?,registration_fees,registration,synthetic
+Les frais changent-ils chaque année ?,registration_fees,registration,synthetic
+Où trouver les informations sur les frais d'inscription ?,registration_fees,registration,synthetic
+Quelles sont les étapes pour une première inscription ?,registration_procedure,registration,synthetic
+Comment procéder pour s'inscrire administrativement ?,registration_procedure,registration,synthetic
+L'inscription se fait-elle d'abord en ligne ?,registration_procedure,registration,synthetic
+Quelle est l'étape après la préinscription ?,registration_procedure,registration,synthetic
+À quel service administratif dois-je transmettre mon dossier ?,registration_procedure,registration,synthetic
+Faut-il prendre un rendez-vous avant le dépôt ?,registration_procedure,registration,synthetic
+Comment valider définitivement mon inscription ?,registration_procedure,registration,synthetic
+Dois-je créer un compte sur la plateforme ?,registration_procedure,registration,synthetic
+Que faire après avoir rempli le formulaire ?,registration_procedure,registration,synthetic
+Comment obtenir la confirmation de mon inscription ?,registration_procedure,registration,synthetic
+Peut-on envoyer le dossier par courrier ?,registration_procedure,registration,synthetic
+Quel service s'occupe des inscriptions ?,registration_procedure,registration,synthetic
+Comment savoir si mon inscription est acceptée ?,registration_procedure,registration,synthetic
+Dois-je me présenter personnellement ?,registration_procedure,registration,synthetic
+Que faire en cas de problème sur la plateforme ?,registration_procedure,registration,synthetic
+Comment corriger une erreur dans le formulaire ?,registration_procedure,registration,synthetic
+Quand reçoit-on le reçu de dépôt du dossier ?,registration_procedure,registration,synthetic
+Le dépôt du dossier suffit-il pour être inscrit ?,registration_procedure,registration,synthetic
+Comment finaliser l'inscription après l'admission ?,registration_procedure,registration,synthetic
+Existe-t-il un guide de la procédure d'inscription ?,registration_procedure,registration,synthetic
+Comment effectuer la réinscription pour l'année prochaine ?,registration_reenrollment,registration,synthetic
+Quels documents préparer pour se réinscrire ?,registration_reenrollment,registration,synthetic
+Quand commence la réinscription des anciens étudiants ?,registration_reenrollment,registration,synthetic
+La réinscription se fait-elle sur la même plateforme ?,registration_reenrollment,registration,synthetic
+Dois-je déposer un nouveau dossier ?,registration_reenrollment,registration,synthetic
+Quelles sont les étapes de la réinscription ?,registration_reenrollment,registration,synthetic
+Les étudiants qui passent en année supérieure doivent-ils se réinscrire ?,registration_reenrollment,registration,synthetic
+Comment obtenir le formulaire de réinscription ?,registration_reenrollment,registration,synthetic
+La carte d'étudiant doit-elle être renouvelée chaque année ?,registration_reenrollment,registration,synthetic
+Peut-on se réinscrire avec des modules en dette ?,registration_reenrollment,registration,synthetic
+Le reçu de l'année précédente est-il nécessaire ?,registration_reenrollment,registration,synthetic
+Comment vérifier que ma réinscription est validée ?,registration_reenrollment,registration,synthetic
+Y a-t-il des frais de réinscription ?,registration_reenrollment,registration,synthetic
+Que faire si la plateforme refuse ma réinscription ?,registration_reenrollment,registration,synthetic
+La réinscription nécessite-t-elle une présence physique ?,registration_reenrollment,registration,synthetic
+Quelle est la procédure pour redoubler ?,registration_reenrollment,registration,synthetic
+Puis-je modifier mes informations pendant la réinscription ?,registration_reenrollment,registration,synthetic
+Les étudiants en rattrapage doivent-ils se réinscrire ?,registration_reenrollment,registration,synthetic
+À qui demander de l'aide pour la réinscription ?,registration_reenrollment,registration,synthetic
+Où consulter les consignes de réinscription ?,registration_reenrollment,registration,synthetic
+Quelle démarche suivre pour recevoir mon certificat de scolarité ?,registration_attestation,registration,synthetic
+À quel service demander une attestation d'inscription ?,registration_attestation,registration,synthetic
+Quels documents présenter pour récupérer une attestation ?,registration_attestation,registration,synthetic
+Combien de temps faut-il pour recevoir une attestation ?,registration_attestation,registration,synthetic
+Puis-je demander une attestation après le dépôt du dossier ?,registration_attestation,registration,synthetic
+Comment faire une demande d'attestation de présence ?,registration_attestation,registration,synthetic
+Peut-on récupérer l'attestation le jour même ?,registration_attestation,registration,synthetic
+L'attestation peut-elle être envoyée par e-mail ?,registration_attestation,registration,synthetic
+Faut-il présenter la carte étudiant ?,registration_attestation,registration,synthetic
+Comment obtenir un duplicata de mon attestation ?,registration_attestation,registration,synthetic
+Une demande écrite est-elle nécessaire ?,registration_attestation,registration,synthetic
+À qui s'adresser si mon attestation n'est pas prête ?,registration_attestation,registration,synthetic
+Peut-on obtenir une attestation provisoire ?,registration_attestation,registration,synthetic
+Quelle est la procédure pour retirer une attestation ?,registration_attestation,registration,synthetic
+Quelqu'un peut-il récupérer mon attestation à ma place ?,registration_attestation,registration,synthetic
+Faut-il payer pour obtenir une attestation ?,registration_attestation,registration,synthetic
+Comment demander une attestation pour une bourse ?,registration_attestation,registration,synthetic
+L'attestation indique-t-elle ma filière et mon année ?,registration_attestation,registration,synthetic
+Que faire si les informations de mon attestation sont incorrectes ?,registration_attestation,registration,synthetic
+Où se trouve le bureau des attestations ?,registration_attestation,registration,synthetic
+Au revoir et à bientôt !,goodbye,general,synthetic
+Je vous souhaite une excellente journée.,goodbye,general,synthetic
+"Merci, je dois vous laisser maintenant.",goodbye,general,synthetic
+À la prochaine conversation !,goodbye,general,synthetic
+Bonne soirée et à bientôt.,goodbye,general,synthetic
+C'était un plaisir de discuter avec vous.,goodbye,general,synthetic
+Je termine notre échange ici.,goodbye,general,synthetic
+On se retrouve une prochaine fois.,goodbye,general,synthetic
+Passez une bonne fin de journée.,goodbye,general,synthetic
+Je vous dis à bientôt.,goodbye,general,synthetic
+"Salut, comment allez-vous aujourd'hui ?",greeting,general,synthetic
+Bonjour à toute l'équipe !,greeting,general,synthetic
+"Bonsoir, j'espère que vous allez bien.",greeting,general,synthetic
+"Coucou, je viens poser une question.",greeting,general,synthetic
+"Hello, est-ce que vous êtes disponible ?",greeting,general,synthetic
+"Salutations, comment ça se passe ?",greeting,general,synthetic
+"Bonjour, je suis nouveau ici.",greeting,general,synthetic
+Bonsoir à vous !,greeting,general,synthetic
+"Salut, j'espère que tout va bien.",greeting,general,synthetic
+"Hey, bonjour !",greeting,general,synthetic
+Pouvez-vous m'expliquer comment utiliser ce chatbot ?,help,general,synthetic
+J'ai besoin d'un peu d'aide pour commencer.,help,general,synthetic
+Quelles sont les fonctionnalités disponibles ?,help,general,synthetic
+Comment poser correctement une question ?,help,general,synthetic
+Je ne sais pas par où commencer.,help,general,synthetic
+Pouvez-vous me guider dans l'utilisation ?,help,general,synthetic
+Comment obtenir une réponse à ma demande ?,help,general,synthetic
+Quelles questions puis-je vous poser ?,help,general,synthetic
+"Je rencontre une difficulté, pouvez-vous m'aider ?",help,general,synthetic
+Montrez-moi comment fonctionne votre assistant.,help,general,synthetic
+Merci beaucoup pour votre disponibilité.,thanks,general,synthetic
+C'est très gentil de votre part.,thanks,general,synthetic
+Je vous remercie pour cette explication.,thanks,general,synthetic
+"Merci, votre réponse m'a été utile.",thanks,general,synthetic
+Un grand merci pour votre assistance.,thanks,general,synthetic
+Je suis reconnaissant pour votre aide.,thanks,general,synthetic
+Merci infiniment pour les informations.,thanks,general,synthetic
+"C'est parfait, merci encore.",thanks,general,synthetic
+Je vous remercie sincèrement.,thanks,general,synthetic
+Merci pour votre patience.,thanks,general,synthetic
+Quelle est la recette pour préparer une pizza ?,out_of_scope,oos,synthetic
+Quel temps fera-t-il demain à Casablanca ?,out_of_scope,oos,synthetic
+Qui a remporté la dernière Coupe du monde ?,out_of_scope,oos,synthetic
+Comment dresser un petit chien ?,out_of_scope,oos,synthetic
+Quels sont les meilleurs films de cette année ?,out_of_scope,oos,synthetic
+Comment organiser un voyage à Paris ?,out_of_scope,oos,synthetic
+Quel téléphone portable me conseillez-vous ?,out_of_scope,oos,synthetic
+Comment planter des tomates dans un jardin ?,out_of_scope,oos,synthetic
+Quelle est la meilleure destination pour les vacances ?,out_of_scope,oos,synthetic
+Comment préparer un gâteau au chocolat ?,out_of_scope,oos,synthetic

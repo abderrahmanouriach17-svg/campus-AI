@@ -1,0 +1,11 @@
+{
+  "demo": true,
+  "source": "EXEMPLE FICTIF - à remplacer par l'emploi du temps officiel",
+  "records": [
+    {"group": "A", "day": "lundi", "start": "08:30", "end": "10:30", "course": "Tech Web", "room": "Salle exemple 1"},
+    {"group": "A", "day": "mardi", "start": "10:30", "end": "12:30", "course": "UML", "room": "Salle exemple 2"},
+    {"group": "A", "day": "jeudi", "start": "14:00", "end": "16:00", "course": "Base de données", "room": "Salle exemple 1"}
+  ],
+  "changes": [],
+  "calendar": []
+}

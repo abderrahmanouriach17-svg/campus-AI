@@ -1,0 +1,55 @@
+RAPPORT EDA DU DATASET
+
+Nombre de questions : 790
+Nombre d'intentions : 28
+Nombre de catégories : 6
+
+Répartition par intention :
+intent
+course_content               30
+course_credits               30
+course_evaluation            30
+course_list                  30
+course_resources             30
+course_teacher               30
+exam_date                    30
+exam_documents               30
+exam_instructions            30
+exam_location                30
+exam_results                 30
+exam_retake                  30
+goodbye                      20
+greeting                     20
+help                         20
+out_of_scope                 20
+registration_attestation     30
+registration_deadline        30
+registration_documents       30
+registration_fees            30
+registration_procedure       30
+registration_reenrollment    30
+thanks                       20
+timetable_calendar           30
+timetable_changes            30
+timetable_day                30
+timetable_room               30
+timetable_week               30
+
+Répartition par catégorie :
+category
+courses         180
+exams           180
+registration    180
+timetable       150
+general          80
+oos              20
+
+Statistiques de longueur :
+count    790.000000
+mean      49.735443
+std       10.706578
+min        6.000000
+25%       44.000000
+50%       51.000000
+75%       57.000000
+max       77.000000

@@ -1,0 +1,46 @@
+
+{
+  "categories": [
+    "courses",
+    "exams",
+    "timetable",
+    "registration",
+    "general",
+    "oos"
+  ],
+  "intents": [
+    {"name": "course_list", "category": "courses"},
+    {"name": "course_content", "category": "courses"},
+    {"name": "course_teacher", "category": "courses"},
+    {"name": "course_credits", "category": "courses"},
+    {"name": "course_resources", "category": "courses"},
+    {"name": "course_evaluation", "category": "courses"},
+
+    {"name": "exam_date", "category": "exams"},
+    {"name": "exam_location", "category": "exams"},
+    {"name": "exam_instructions", "category": "exams"},
+    {"name": "exam_results", "category": "exams"},
+    {"name": "exam_retake", "category": "exams"},
+    {"name": "exam_documents", "category": "exams"},
+
+    {"name": "timetable_day", "category": "timetable"},
+    {"name": "timetable_week", "category": "timetable"},
+    {"name": "timetable_room", "category": "timetable"},
+    {"name": "timetable_changes", "category": "timetable"},
+    {"name": "timetable_calendar", "category": "timetable"},
+
+    {"name": "registration_documents", "category": "registration"},
+    {"name": "registration_deadline", "category": "registration"},
+    {"name": "registration_fees", "category": "registration"},
+    {"name": "registration_procedure", "category": "registration"},
+    {"name": "registration_reenrollment", "category": "registration"},
+    {"name": "registration_attestation", "category": "registration"},
+
+    {"name": "greeting", "category": "general"},
+    {"name": "goodbye", "category": "general"},
+    {"name": "thanks", "category": "general"},
+    {"name": "help", "category": "general"},
+
+    {"name": "out_of_scope", "category": "oos"}
+  ]
+}
