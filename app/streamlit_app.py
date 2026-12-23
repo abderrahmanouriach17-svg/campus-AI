@@ -13,6 +13,7 @@ sys.path[:0] = [str(ROOT), str(ROOT / "app")]
 
 import streamlit as st  # noqa: E402
 
+import features  # noqa: E402
 import store  # noqa: E402
 from src.chatbot.factory import build_engine  # noqa: E402
 from theme import apply_theme  # noqa: E402
@@ -148,6 +149,7 @@ def main():
 
     user = st.session_state.user
     sidebar(engine, user)
+    features.tools(engine)
     messages = st.session_state.messages
     prompt = st.chat_input("Écrivez votre question...") or st.session_state.pop("clicked", None)
 
@@ -178,6 +180,8 @@ def main():
         with top:
             share_menu(user, messages)
     show(messages)
+
+    features.feedback(messages, st.session_state.chat_id)
 
     saved = st.session_state.get("suggestions")
     if saved and saved[0] == (st.session_state.chat_id, len(messages)):

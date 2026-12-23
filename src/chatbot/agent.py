@@ -41,7 +41,7 @@ def call_gemini(key, system, contents):
         URL.format(model), data=json.dumps(body).encode("utf-8"),
         headers={"Content-Type": "application/json", "x-goog-api-key": key})
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
+        with urllib.request.urlopen(request, timeout=60) as response:
             data = json.load(response)
     except urllib.error.HTTPError as exc:
         raise RuntimeError(f"Gemini {exc.code}: {exc.read().decode('utf-8', 'replace')[:400]}")
@@ -64,6 +64,11 @@ class AgentEngine:
     def __getattr__(self, name):
         return getattr(self.base, name)
 
+    def ask(self, prompt, filedata=None):
+        parts = ([{"inlineData": filedata}] if filedata else []) + [{"text": prompt}]
+        return call_gemini(self.key, "You are a precise study assistant for students.",
+                           [{"role": "user", "parts": parts}])
+
     def respond(self, message, session=None):
         session = self.base.new_session() if session is None else session
         previous = list(session["history"])[-8:]
@@ -74,7 +79,10 @@ class AgentEngine:
         for turn in previous:
             contents.append({"role": "user", "parts": [{"text": turn["user"]}]})
             contents.append({"role": "model", "parts": [{"text": turn["bot"]}]})
-        contents.append({"role": "user", "parts": [{"text": message.strip()}]})
+        parts = [{"text": message.strip()}]
+        if session.get("file"):
+            parts.insert(0, {"inlineData": session["file"]})
+        contents.append({"role": "user", "parts": parts})
         school = json.dumps(self.base.kb._data, ensure_ascii=False)
         try:
             answer = call_gemini(self.key, f"{SYSTEM}\n\nSCHOOL DATA:\n{school}", contents)
@@ -83,6 +91,10 @@ class AgentEngine:
                 return result
         except Exception as exc:
             logger.warning("API indisponible, réponse locale utilisée : %s", exc)
+            if session.get("file"):
+                return {**result, "status": "ok", "suggestions": [],
+                        "text": "Je ne peux pas lire le fichier pour le moment "
+                                "(IA indisponible). Réessayez."}
             return result
         session["history"][-1]["bot"] = text
         session["pending"] = None

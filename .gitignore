@@ -8,3 +8,4 @@ __pycache__/
 .pytest_cache/
 campusai.db
 .streamlit/secrets.toml
+data/feedback.csv
