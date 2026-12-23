@@ -1,0 +1,162 @@
+"""CampusAI : interface Streamlit (comptes, historique, partage).
+
+Lancement : streamlit run app/streamlit_app.py
+Mode : variable CHATBOT_MODE = fake (défaut) | real.
+"""
+import os
+import sys
+import uuid
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT), str(ROOT / "app")]
+
+import streamlit as st  # noqa: E402
+from PIL import Image  # noqa: E402
+
+import store  # noqa: E402
+from src.chatbot.factory import build_engine  # noqa: E402
+from theme import apply_theme  # noqa: E402
+
+QUESTIONS = [
+    "Quelle est la liste des cours ?",
+    "Quand est l'examen de UML ?",
+    "Quels sont les horaires des cours pour mardi ?",
+    "Quels sont les documents d'inscription ?",
+]
+
+
+@st.cache_resource(show_spinner="Chargement de CampusAI...")
+def load_engine(mode):
+    return build_engine(mode=mode)
+
+
+@st.cache_data
+def load_logo():
+    # on découpe la partie utile de l'image du logo
+    return Image.open(ROOT / "assets" / "logo.jpeg").crop((200, 270, 1050, 560))
+
+
+def new_chat(engine):
+    st.session_state.chat_id = uuid.uuid4().hex
+    st.session_state.session = engine.new_session()
+    st.session_state.messages = []
+
+
+def show(messages):
+    for msg in messages:
+        with st.chat_message(msg["role"]):
+            st.write(msg["text"])
+
+
+def transcript(messages):
+    return "\n\n".join(
+        f"{'Moi' if m['role'] == 'user' else 'CampusAI'} : {m['text']}" for m in messages)
+
+
+def login_page():
+    st.title("Bienvenue sur :violet[CampusAI]")
+    st.write("Connectez-vous pour poser vos questions et garder votre historique.")
+    login, signup = st.tabs(["Se connecter", "Créer un compte"])
+    with login, st.form("login"):
+        name = st.text_input("Nom d'utilisateur").strip().lower()
+        password = st.text_input("Mot de passe", type="password")
+        if st.form_submit_button("Se connecter"):
+            if store.check_user(name, password):
+                st.session_state.user = name
+                st.rerun()
+            st.error("Nom d'utilisateur ou mot de passe incorrect.")
+    with signup, st.form("signup"):
+        name = st.text_input("Choisissez un nom d'utilisateur").strip().lower()
+        password = st.text_input("Choisissez un mot de passe (8 caractères minimum)",
+                                 type="password")
+        if st.form_submit_button("Créer mon compte"):
+            if not name or len(password) < 8:
+                st.error("Entrez un nom et un mot de passe d'au moins 8 caractères.")
+            elif store.create_user(name, password):
+                st.session_state.user = name
+                st.rerun()
+            else:
+                st.error("Ce nom est déjà utilisé.")
+
+
+def sidebar(engine, user):
+    with st.sidebar:
+        st.write(f"Connecté : **{user}**")
+        if st.button("Nouvelle conversation", width="stretch", key="new"):
+            new_chat(engine)
+            st.rerun()
+        st.subheader("Historique")
+        for chat_id, title in store.list_chats(user):
+            if st.button(title, key=chat_id, width="stretch"):
+                new_chat(engine)
+                st.session_state.chat_id = chat_id
+                st.session_state.messages = store.load_chat(chat_id, user)
+                st.rerun()
+        st.divider()
+        if st.button("Se déconnecter", width="stretch", key="logout"):
+            st.session_state.clear()
+            st.rerun()
+
+
+def main():
+    st.set_page_config(page_title="CampusAI", page_icon="🎓")
+    apply_theme()
+    st.image(load_logo(), width=260)
+
+    # Lien de partage : lecture seule, sans connexion
+    token = st.query_params.get("share")
+    if token:
+        messages = store.shared_chat(token)
+        if messages is None:
+            st.error("Ce lien de partage n'existe pas.")
+        else:
+            st.caption("Conversation partagée (lecture seule)")
+            show(messages)
+        return
+
+    if "user" not in st.session_state:
+        login_page()
+        return
+
+    mode = os.getenv("CHATBOT_MODE", "fake").strip().lower()
+    try:
+        engine = load_engine(mode)
+    except (RuntimeError, ValueError) as exc:
+        st.error(f"Impossible de démarrer le chatbot : {exc}")
+        st.stop()
+    if "messages" not in st.session_state:
+        new_chat(engine)
+    if mode == "fake":
+        st.warning("Mode démo : composants simulés et données fictives.")
+
+    user = st.session_state.user
+    sidebar(engine, user)
+    messages = st.session_state.messages
+    prompt = st.chat_input("Écrivez votre question...")
+
+    if not messages:
+        st.title("Comment puis-je vous aider ?")
+        for question in QUESTIONS:
+            if st.button(question, width="stretch"):
+                prompt = question
+
+    if prompt:
+        out = engine.respond(prompt, st.session_state.session)
+        messages.append({"role": "user", "text": prompt})
+        messages.append({"role": "assistant", "text": out["text"]})
+        store.save_chat(st.session_state.chat_id, user, messages)
+        st.rerun()
+
+    show(messages)
+    if messages:
+        with st.expander("Copier ou partager cette conversation"):
+            st.write("Pour copier, utilisez l'icône en haut à droite du cadre.")
+            st.code(transcript(messages), language=None, wrap_lines=True)
+            if st.button("Créer un lien de partage"):
+                code = store.share_chat(st.session_state.chat_id, user)
+                st.write("Toute personne qui a ce lien peut lire la conversation :")
+                st.code(f"{st.context.url.split('?')[0]}?share={code}", language=None)
+
+
+main()
