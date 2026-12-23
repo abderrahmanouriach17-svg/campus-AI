@@ -49,4 +49,7 @@ def build_engine(mode=None, models_dir=None, kb_dir=None, confidence_threshold=0
     engine = ChatbotEngine(predictor, extractor, kb,
                            confidence_threshold=confidence_threshold)
     engine.mode = mode  # permet à l'interface d'afficher un bandeau "mode démo"
+    if mode == "real":
+        from src.chatbot.agent import wrap
+        engine = wrap(engine)
     return engine

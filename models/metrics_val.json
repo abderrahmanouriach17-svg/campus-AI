@@ -1,5 +1,5 @@
 {
-  "best_epoch": 23,
-  "val_macro_f1": 0.7359642341785199,
-  "val_accuracy": 0.7457627118644068
+  "best_epoch": 11,
+  "val_macro_f1": 0.7545042259327974,
+  "val_accuracy": 0.7542372881355932
 }

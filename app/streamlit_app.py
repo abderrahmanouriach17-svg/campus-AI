@@ -149,7 +149,7 @@ def main():
     user = st.session_state.user
     sidebar(engine, user)
     messages = st.session_state.messages
-    prompt = st.chat_input("Écrivez votre question...")
+    prompt = st.chat_input("Écrivez votre question...") or st.session_state.pop("clicked", None)
 
     if not messages:
         st.title("Comment puis-je vous aider ?")
@@ -165,12 +165,26 @@ def main():
         messages.append({"role": "user", "text": prompt})
         messages.append({"role": "assistant", "text": out["text"]})
         store.save_chat(st.session_state.chat_id, user, messages)
+        options = out.get("suggestions", [])
+        if out["status"] == "low_confidence":
+            options = ["Liste des cours", "Les examens", "Emploi du temps", "Inscription"]
+        elif out["status"] == "missing_info" and out["text"] == "Pour quel cours ?":
+            options = [r["name"] for r in engine.kb._records("courses")] \
+                if hasattr(engine.kb, "_records") else []
+        st.session_state.suggestions = ((st.session_state.chat_id, len(messages)), options)
         st.rerun()
 
     if messages:
         with top:
             share_menu(user, messages)
     show(messages)
+
+    saved = st.session_state.get("suggestions")
+    if saved and saved[0] == (st.session_state.chat_id, len(messages)):
+        for i, label in enumerate(saved[1]):
+            if st.button(label, key=f"s{i}"):
+                st.session_state.clicked = label
+                st.rerun()
 
 
 main()

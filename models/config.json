@@ -1,5 +1,5 @@
 {
-  "vocab_size": 738,
+  "vocab_size": 776,
   "num_classes": 28,
   "embed_dim": 100,
   "hidden_dim": 128,
@@ -9,5 +9,5 @@
   "seed": 42,
   "lr": 0.002,
   "batch_size": 32,
-  "best_epoch": 23
+  "best_epoch": 11
 }

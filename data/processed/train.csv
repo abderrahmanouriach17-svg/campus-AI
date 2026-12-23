@@ -552,3 +552,40 @@ Je ne sais pas par où commencer.,help,general,synthetic
 Comment se passe l'entrée des étudiants dans la salle d'examen ?,exam_instructions,exams,synthetic
 Je voudrais connaître la date du rattrapage.,exam_retake,exams,synthetic
 Est-ce possible de consulter le résultat d'un seul module ?,exam_results,exams,synthetic
+hi,greeting,general,manual
+hello,greeting,general,manual
+hey,greeting,general,manual
+hi there,greeting,general,manual
+"hello, how are you?",greeting,general,manual
+good morning,greeting,general,manual
+salam,greeting,general,manual
+"salam, labas?",greeting,general,manual
+slt,greeting,general,manual
+bjr,greeting,general,manual
+"salut, ça va ?",greeting,general,manual
+comment ça va ?,greeting,general,manual
+"bonjour, comment tu vas ?",greeting,general,manual
+"hey, ça va ?",greeting,general,manual
+bye,goodbye,general,manual
+goodbye,goodbye,general,manual
+see you later,goodbye,general,manual
+bslama,goodbye,general,manual
+"bye, à plus",goodbye,general,manual
+ciao,goodbye,general,manual
+thanks,thanks,general,manual
+thank you,thanks,general,manual
+thank you so much,thanks,general,manual
+thx,thanks,general,manual
+chokran,thanks,general,manual
+ok merci,thanks,general,manual
+"super, merci",thanks,general,manual
+"nice, thanks",thanks,general,manual
+help,help,general,manual
+help me,help,general,manual
+can you help me?,help,general,manual
+what can you do?,help,general,manual
+who are you?,help,general,manual
+qui es-tu ?,help,general,manual
+tu peux m'aider ?,help,general,manual
+tu sais faire quoi ?,help,general,manual
+c'est quoi ce bot ?,help,general,manual

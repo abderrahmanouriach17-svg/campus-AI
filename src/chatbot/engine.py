@@ -5,11 +5,16 @@ Contrat (docs/CONTRACT.md) :
 """
 import logging
 
+from src.chatbot.assistant import understand
+
+from src.chatbot.smalltalk import smalltalk
+
 logger = logging.getLogger(__name__)
 
 MSG_EMPTY = "Veuillez écrire votre question."
 MSG_OOS = (
-    "Je peux seulement vous aider sur les cours, les examens, "
+    "Bonne question, mais elle sort de mon domaine. Je peux vous aider sur "
+    "les cours, les examens, "
     "l'emploi du temps et les inscriptions."
 )
 MSG_LOW_CONF = (
@@ -83,6 +88,18 @@ class ChatbotEngine:
         category = pred.get("category")
         confidence = float(pred.get("confidence", 0.0))
         top_k = pred.get("top_k", [])
+
+        guided = understand(text, pending, self.kb)
+        if guided:
+            session["pending"] = guided["pending"]
+            result = self._result(guided["text"], guided["intent"], guided["category"],
+                                  1.0, "ok", top_k)
+            result["suggestions"] = guided["suggestions"]
+            return result
+
+        small = smalltalk(text)
+        if small:
+            return self._result(small[1], small[0], "general", 1.0, "ok", top_k)
 
         if pred.get("is_oos"):
             return self._result(MSG_OOS, intent, category, confidence, "out_of_scope", top_k)
