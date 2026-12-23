@@ -4,6 +4,8 @@ primaryColor = "#4A52C9"
 backgroundColor = "#FAF6F0"
 secondaryBackgroundColor = "#F1EAE0"
 textColor = "#2B2420"
+font = "Onest:https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap"
+headingFont = "'Young Serif':https://fonts.googleapis.com/css2?family=Young+Serif&display=swap"
 
 [client]
 toolbarMode = "minimal"

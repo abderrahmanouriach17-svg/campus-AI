@@ -3,8 +3,10 @@
 Lancement : streamlit run app/streamlit_app.py
 Mode : variable CHATBOT_MODE = fake (défaut) | real.
 """
+import html
 import os
 import sys
+import time
 import uuid
 from pathlib import Path
 
@@ -52,29 +54,31 @@ def transcript(messages):
 
 
 def login_page():
-    st.title("Votre vie étudiante, en une question.")
-    st.write("Connectez-vous pour poser vos questions et garder votre historique.")
-    login, signup = st.tabs(["Se connecter", "Créer un compte"])
-    with login, st.form("login"):
-        name = st.text_input("Nom d'utilisateur").strip().lower()
-        password = st.text_input("Mot de passe", type="password")
-        if st.form_submit_button("Se connecter", type="primary", width="stretch"):
-            if store.check_user(name, password):
-                st.session_state.user = name
-                st.rerun()
-            st.error("Nom d'utilisateur ou mot de passe incorrect.")
-    with signup, st.form("signup"):
-        name = st.text_input("Choisissez un nom d'utilisateur").strip().lower()
-        password = st.text_input("Choisissez un mot de passe (8 caractères minimum)",
-                                 type="password")
-        if st.form_submit_button("Créer mon compte", type="primary", width="stretch"):
-            if not name or len(password) < 8:
-                st.error("Entrez un nom et un mot de passe d'au moins 8 caractères.")
-            elif store.create_user(name, password):
-                st.session_state.user = name
-                st.rerun()
-            else:
-                st.error("Ce nom est déjà utilisé.")
+    st.html("<div class='hero'><span class='badge'>CampusAI · EST Tétouan</span>"
+            "<div class='title'>Votre vie étudiante,<br>en une question.</div>"
+            "<div class='sub'>Cours, examens, emploi du temps et révisions.</div></div>")
+    with st.container(key="auth"):
+        login, signup = st.tabs(["Se connecter", "Créer un compte"])
+        with login, st.form("login"):
+            name = st.text_input("Nom d'utilisateur").strip().lower()
+            password = st.text_input("Mot de passe", type="password")
+            if st.form_submit_button("Se connecter", type="primary", width="stretch"):
+                if store.check_user(name, password):
+                    st.session_state.user = name
+                    st.rerun()
+                st.error("Nom d'utilisateur ou mot de passe incorrect.")
+        with signup, st.form("signup"):
+            name = st.text_input("Choisissez un nom d'utilisateur").strip().lower()
+            password = st.text_input("Choisissez un mot de passe (8 caractères minimum)",
+                                     type="password")
+            if st.form_submit_button("Créer mon compte", type="primary", width="stretch"):
+                if not name or len(password) < 8:
+                    st.error("Entrez un nom et un mot de passe d'au moins 8 caractères.")
+                elif store.create_user(name, password):
+                    st.session_state.user = name
+                    st.rerun()
+                else:
+                    st.error("Ce nom est déjà utilisé.")
 
 
 def share_menu(user, messages):
@@ -119,7 +123,8 @@ def main():
     # logo à gauche, partage à droite (reste sur une ligne sur mobile)
     top = st.container(horizontal=True, horizontal_alignment="distribute",
                        vertical_alignment="center")
-    top.image(str(ROOT / "assets" / "logo.png"), width=170)
+    if "user" in st.session_state or "share" in st.query_params:
+        top.image(str(ROOT / "assets" / "logo.png"), width=170)
 
     # Lien de partage : lecture seule, sans connexion
     token = st.query_params.get("share")
@@ -149,21 +154,27 @@ def main():
 
     user = st.session_state.user
     sidebar(engine, user)
-    features.tools(engine)
     messages = st.session_state.messages
-    prompt = st.chat_input("Écrivez votre question...") or st.session_state.pop("clicked", None)
+    typed = features.tools(engine)
+    prompt = typed or st.session_state.pop("clicked", None)
 
-    if not messages:
-        st.title("Comment puis-je vous aider ?")
-        columns = []
+    if not messages and not prompt:
+        st.html(f"<div class='hello'><div class='name'>Bonjour, <span>"
+                f"{html.escape(user.title())}</span></div>"
+                f"<div class='sub'>Comment puis-je vous aider aujourd'hui ?</div></div>")
+        columns = st.columns(2)
         for i, question in enumerate(QUESTIONS):
-            if i % 2 == 0:
-                columns = st.columns(2)
             if columns[i % 2].button(question, key=f"q{i}", width="stretch"):
-                prompt = question
+                st.session_state.clicked = question
+                st.rerun()
 
     if prompt:
+        show(messages + [{"role": "user", "text": prompt}])
+        with st.chat_message("assistant", avatar=AVATARS["assistant"]):
+            st.html("<span class='thinking'>CampusAI réfléchit...</span>")
+        started = time.monotonic()
         out = engine.respond(prompt, st.session_state.session)
+        time.sleep(max(0, 0.9 - (time.monotonic() - started)))  # laisse lire la phrase
         messages.append({"role": "user", "text": prompt})
         messages.append({"role": "assistant", "text": out["text"]})
         store.save_chat(st.session_state.chat_id, user, messages)
@@ -176,7 +187,7 @@ def main():
         st.session_state.suggestions = ((st.session_state.chat_id, len(messages)), options)
         st.rerun()
 
-    if messages:
+    if messages and not prompt:
         with top:
             share_menu(user, messages)
     show(messages)

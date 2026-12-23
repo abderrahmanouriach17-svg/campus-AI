@@ -127,27 +127,53 @@ def planner_dialog(engine):
                        "planning_revision.csv", "text/csv", on_click="ignore")
 
 
+def read_input(engine, value):
+    """Texte (et fichier joint) venant de la barre d'écriture."""
+    if value is None or isinstance(value, str):
+        return value
+    text = value.text.strip()
+    if value.files:
+        upload = value.files[0]
+        ext = upload.name.rsplit(".", 1)[-1].lower()
+        if not hasattr(engine, "ask"):
+            st.toast("La lecture de fichiers a besoin de l'IA (GEMINI_API_KEY).")
+        elif upload.size > MAX_BYTES or ext not in TYPES:
+            st.toast("Fichier refusé (PDF, image ou texte, 5 Mo maximum).")
+        else:
+            st.session_state.attached = {
+                "chat": st.session_state.chat_id, "name": upload.name,
+                "file": {"mimeType": TYPES[ext],
+                         "data": base64.b64encode(upload.getvalue()).decode("ascii")}}
+            st.session_state.session["file"] = st.session_state.attached["file"]
+            text = text or "Résume ce fichier."
+    return text or None
+
+
 def tools(engine):
-    with st.sidebar:
-        st.divider()
-        if st.button("Quiz de révision", icon=":material/quiz:", width="stretch"):
-            quiz_dialog(engine)
-        if st.button("Planning de révision", icon=":material/calendar_month:", width="stretch"):
-            planner_dialog(engine)
-        upload = st.file_uploader("Ajouter un fichier (PDF, image, texte)", type=list(TYPES),
-                                  key=f"file_{st.session_state.chat_id}")
+    """Barre du bas : quiz, planning et zone d'écriture avec envoi de fichier."""
     st.session_state.session.pop("file", None)
-    if upload is None:
-        return
-    if not hasattr(engine, "ask"):
-        st.sidebar.info("La lecture de fichiers a besoin de l'IA (GEMINI_API_KEY).")
-    elif upload.size > MAX_BYTES:
-        st.sidebar.error("Fichier trop grand (5 Mo maximum).")
-    else:
-        mime = TYPES[upload.name.rsplit(".", 1)[-1].lower()]
-        data = base64.b64encode(upload.getvalue()).decode("ascii")
-        st.session_state.session["file"] = {"mimeType": mime, "data": data}
-        st.sidebar.caption("Posez maintenant une question sur ce fichier.")
+    attached = st.session_state.get("attached")
+    if attached and attached["chat"] != st.session_state.chat_id:
+        attached = None
+    with st.bottom:
+        if attached and st.button(f"{attached['name']}  ✕", icon=":material/attach_file:",
+                                  help="Retirer le fichier", key="remove_file"):
+            st.session_state.pop("attached")
+            attached = None
+        if attached:
+            st.session_state.session["file"] = attached["file"]
+        with st.container(horizontal=True, vertical_alignment="center", gap="small"):
+            quiz = st.button("", icon=":material/quiz:", help="Quiz de révision",
+                             key="tool_quiz")
+            plan = st.button("", icon=":material/calendar_month:",
+                             help="Planning de révision", key="tool_plan")
+            value = st.chat_input("Écrivez votre question...", accept_file=True,
+                                  file_type=list(TYPES))
+    if quiz:
+        quiz_dialog(engine)
+    if plan:
+        planner_dialog(engine)
+    return read_input(engine, value)
 
 
 def feedback(messages, chat_id):

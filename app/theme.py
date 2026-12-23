@@ -1,16 +1,16 @@
 """Style chaud et minimal, avec une grille de points qui réagit à la souris."""
 import streamlit as st
 
-CSS = """
+CSS = r"""
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:wght@500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
 .stApp { background: #FAF6F0; }
 [data-testid="stAppViewContainer"], [data-testid="stHeader"],
 [data-testid="stBottom"] > div { background: transparent; }
 #fond { position: fixed; inset: 0; pointer-events: none; z-index: 0; }
 [data-testid="stMain"], [data-testid="stSidebar"] { position: relative; z-index: 1; }
 .block-container { max-width: 720px; padding-top: 3.5rem; }
-.stApp h1 { font-family: 'Newsreader', Georgia, serif; font-weight: 500;
+.stApp h1 { font-family: 'Young Serif', Georgia, serif; font-weight: 400;
             font-size: 2.2rem; line-height: 1.15; margin-top: 2rem; }
 [data-testid="stSidebar"] { border-right: 1px solid #E5DACB; }
 [data-testid="stChatMessage"] { background: transparent; }
@@ -32,6 +32,47 @@ CSS = """
 [data-testid="stPopover"] button > div > div:last-child:not(:first-child),
 [data-testid="stPopover"] button > div + div { display: none; }
 [data-testid^="stChatMessageAvatar"] { display: none; }
+/* pas d'écran grisé pendant que l'app travaille */
+[data-stale="true"], .stElementContainer[data-stale="true"] {
+    opacity: 1 !important; transition: none !important; }
+
+/* pouces : vert si j'aime, rouge sinon */
+[data-testid="stFeedback"] button[aria-label="Thumbs up"][aria-checked="true"] {
+    background: #DCF3E2 !important; color: #15803D !important; }
+[data-testid="stFeedback"] button[aria-label="Thumbs down"][aria-checked="true"] {
+    background: #FBE1DF !important; color: #C62828 !important; }
+[data-testid="stFeedback"] button[aria-checked="true"] span { color: inherit !important; }
+
+/* phrase de réflexion */
+.thinking { font-weight: 500; display: inline-block;
+    background: linear-gradient(90deg, #1F1A17 35%, #B5A999 50%, #1F1A17 65%);
+    background-size: 220% 100%; -webkit-background-clip: text; background-clip: text;
+    color: transparent; animation: shine 1.6s linear infinite; }
+@keyframes shine { from { background-position: 120% 0; } to { background-position: -100% 0; } }
+
+/* accueil */
+.hello { text-align: center; margin: 1rem 0 2rem; }
+.hello .name { font-family: 'Young Serif', Georgia, serif; font-size: clamp(2.2rem, 6vw, 3.4rem);
+    line-height: 1.15; color: #2B2420; }
+.hello .name span { color: #4A52C9; }
+.hello .sub { color: #7A6E62; font-size: 1.1rem; margin-top: .6rem; }
+
+/* page de connexion */
+.hero { text-align: center; margin-bottom: 1.2rem; }
+.hero .badge { display: inline-block; padding: .3rem .9rem; border-radius: 99px;
+    background: #ECEBFA; color: #4A52C9; font-weight: 600; font-size: .85rem; }
+.hero .title { font-family: 'Young Serif', Georgia, serif; font-size: clamp(1.9rem, 5vw, 2.7rem);
+    line-height: 1.2; margin: 1rem 0 .5rem; }
+.hero .sub { color: #7A6E62; }
+.st-key-auth { max-width: 460px; margin: 0 auto; background: #FFFDF9; border: 1px solid #E5DACB;
+    border-radius: 22px; padding: 1.4rem; box-shadow: 0 18px 50px rgba(74,60,40,.10); }
+.st-key-auth [data-testid="stForm"] { border: 0; padding: .5rem 0 0; }
+.st-key-auth [data-baseweb="tab-list"] { justify-content: center; gap: 2rem; }
+.st-key-auth button[kind="primaryFormSubmit"] { border-radius: 12px; min-height: 3rem; }
+
+/* boutons icônes à côté de la barre d'écriture */
+.st-key-tool_quiz button, .st-key-tool_plan button {
+    width: 2.8rem; height: 2.8rem; min-height: 2.8rem; padding: 0; border-radius: 50%; }
 </style>
 """
 
